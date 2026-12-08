@@ -1,0 +1,60 @@
+{
+  "app": "Pacará Studio",
+  "channel": "beta",
+  "guide": "https://github.com/AleXandrePampuri/pacara-releases#readme",
+  "current": "0.1.0-beta.2",
+  "releases": [
+    {
+      "version": "0.1.0-beta.2",
+      "tag": "v0.1.0-beta.2",
+      "date": "2026-12-08",
+      "notes": "https://github.com/AleXandrePampuri/pacara-releases/releases/tag/v0.1.0-beta.2",
+      "files": [
+        {
+          "os": "windows",
+          "arch": "x64",
+          "for": "Windows 10 ou 11 (64 bits)",
+          "name": "Pacara-Studio-0.1.0-beta.2-Windows-x64.exe",
+          "url": "https://github.com/AleXandrePampuri/pacara-releases/releases/download/v0.1.0-beta.2/Pacara-Studio-0.1.0-beta.2-Windows-x64.exe",
+          "bytes": 248449667,
+          "sha256": "22b139b78dc469e7f5424c4596d0b37f8ca3b82a65c489c48ae23e06e43db604"
+        },
+        {
+          "os": "macos",
+          "arch": "arm64",
+          "for": "Mac com chip Apple (M1 ou mais novo)",
+          "name": "Pacara-Studio-0.1.0-beta.2-Mac-Apple-Silicon.dmg",
+          "url": "https://github.com/AleXandrePampuri/pacara-releases/releases/download/v0.1.0-beta.2/Pacara-Studio-0.1.0-beta.2-Mac-Apple-Silicon.dmg",
+          "bytes": 267893108,
+          "sha256": "3d8d62a7c7806074e9f79a6b2b8a6f68f1b90523ab84d703f6ea85301afaab08"
+        },
+        {
+          "os": "macos",
+          "arch": "x64",
+          "for": "Mac com processador Intel",
+          "name": "Pacara-Studio-0.1.0-beta.2-Mac-Intel.dmg",
+          "url": "https://github.com/AleXandrePampuri/pacara-releases/releases/download/v0.1.0-beta.2/Pacara-Studio-0.1.0-beta.2-Mac-Intel.dmg",
+          "bytes": 275888931,
+          "sha256": "c7a6bc9d533389efb813753a161b1ecd5052451835f909fc3947659da5faad2b"
+        }
+      ]
+    },
+    {
+      "version": "0.1.0-beta.1",
+      "tag": "v0.1.0-beta.1",
+      "date": "2026-12-08",
+      "notes": "https://github.com/AleXandrePampuri/pacara-releases/releases/tag/v0.1.0-beta.1",
+      "superseded_by": "0.1.0-beta.2",
+      "files": [
+        {
+          "os": "windows",
+          "arch": "x64",
+          "for": "Windows 10 ou 11 (64 bits)",
+          "name": "Pacara-Studio-0.1.0-beta.1-x64.exe",
+          "url": "https://github.com/AleXandrePampuri/pacara-releases/releases/download/v0.1.0-beta.1/Pacara-Studio-0.1.0-beta.1-x64.exe",
+          "sha256": "8ca665d363036b541ee85f44af791fc371675c38a02d12b86ecd653efa6ce234"
+        }
+      ]
+    }
+  ]
+}
