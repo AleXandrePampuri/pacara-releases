@@ -2,8 +2,47 @@
   "app": "Pacará Studio",
   "channel": "beta",
   "guide": "https://github.com/AleXandrePampuri/pacara-releases#readme",
-  "current": "0.1.0-beta.2",
+  "current": "0.1.0-beta.3",
   "releases": [
+    {
+      "version": "0.1.0-beta.3",
+      "tag": "v0.1.0-beta.3",
+      "date": "2026-12-10",
+      "notes": "https://github.com/AleXandrePampuri/pacara-releases/releases/tag/v0.1.0-beta.3",
+      "auto_update": {
+        "windows": true,
+        "macos": false
+      },
+      "files": [
+        {
+          "os": "windows",
+          "arch": "x64",
+          "for": "Windows 10 ou 11 (64 bits)",
+          "name": "Pacara-Studio-0.1.0-beta.3-Windows-x64.exe",
+          "url": "https://github.com/AleXandrePampuri/pacara-releases/releases/download/v0.1.0-beta.3/Pacara-Studio-0.1.0-beta.3-Windows-x64.exe",
+          "bytes": 248452704,
+          "sha256": "f07e99a7d80a69b050463ff14bf58027badb13091e179c9a3748b32ff9421db7"
+        },
+        {
+          "os": "macos",
+          "arch": "arm64",
+          "for": "Mac com chip Apple (M1 ou mais novo)",
+          "name": "Pacara-Studio-0.1.0-beta.3-Mac-Apple-Silicon.dmg",
+          "url": "https://github.com/AleXandrePampuri/pacara-releases/releases/download/v0.1.0-beta.3/Pacara-Studio-0.1.0-beta.3-Mac-Apple-Silicon.dmg",
+          "bytes": 267901714,
+          "sha256": "6249328717403957a8ed652e340959497d9c2abddd94d72e6d5c0edec0156454"
+        },
+        {
+          "os": "macos",
+          "arch": "x64",
+          "for": "Mac com processador Intel",
+          "name": "Pacara-Studio-0.1.0-beta.3-Mac-Intel.dmg",
+          "url": "https://github.com/AleXandrePampuri/pacara-releases/releases/download/v0.1.0-beta.3/Pacara-Studio-0.1.0-beta.3-Mac-Intel.dmg",
+          "bytes": 275892252,
+          "sha256": "52f1007e9e9830f4b6c1db427172863f5d25a883cbd470ab23a7e7e7fa03aa6b"
+        }
+      ]
+    },
     {
       "version": "0.1.0-beta.2",
       "tag": "v0.1.0-beta.2",
@@ -37,7 +76,8 @@
           "bytes": 275888931,
           "sha256": "c7a6bc9d533389efb813753a161b1ecd5052451835f909fc3947659da5faad2b"
         }
-      ]
+      ],
+      "superseded_by": "0.1.0-beta.3"
     },
     {
       "version": "0.1.0-beta.1",
@@ -56,5 +96,6 @@
         }
       ]
     }
-  ]
+  ],
+  "notes_for_ai": "Windows builds from 0.1.0-beta.3 update themselves from latest.yml in the newest (non-prerelease) release. Mac updates are manual."
 }
