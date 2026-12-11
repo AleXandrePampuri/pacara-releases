@@ -4,13 +4,13 @@ O Pacará Studio é um app para conversar e trabalhar com vários assistentes de
 
 Este repositório guarda só os instaladores, as notas de cada versão e este guia. O código do app fica em outro repositório, privado.
 
-## Baixar a versão atual: 0.1.1
+## Baixar a versão atual: 0.1.2
 
 | Seu computador | Arquivo | Tamanho |
 | --- | --- | --- |
-| **Windows 10 ou 11** (64 bits) | [⬇ Pacara-Studio-0.1.1-Windows-x64.exe](https://github.com/AleXandrePampuri/pacara-releases/releases/download/v0.1.1/Pacara-Studio-0.1.1-Windows-x64.exe) | 237 MB |
-| **Mac com chip Apple** (M1, M2, M3, M4…) | [⬇ Pacara-Studio-0.1.1-Mac-Apple-Silicon.dmg](https://github.com/AleXandrePampuri/pacara-releases/releases/download/v0.1.1/Pacara-Studio-0.1.1-Mac-Apple-Silicon.dmg) | 256 MB |
-| **Mac com processador Intel** | [⬇ Pacara-Studio-0.1.1-Mac-Intel.dmg](https://github.com/AleXandrePampuri/pacara-releases/releases/download/v0.1.1/Pacara-Studio-0.1.1-Mac-Intel.dmg) | 263 MB |
+| **Windows 10 ou 11** (64 bits) | [⬇ Pacara-Studio-0.1.2-Windows-x64.exe](https://github.com/AleXandrePampuri/pacara-releases/releases/download/v0.1.2/Pacara-Studio-0.1.2-Windows-x64.exe) | 237 MB |
+| **Mac com chip Apple** (M1, M2, M3, M4…) | [⬇ Pacara-Studio-0.1.2-Mac-Apple-Silicon.dmg](https://github.com/AleXandrePampuri/pacara-releases/releases/download/v0.1.2/Pacara-Studio-0.1.2-Mac-Apple-Silicon.dmg) | 256 MB |
+| **Mac com processador Intel** | [⬇ Pacara-Studio-0.1.2-Mac-Intel.dmg](https://github.com/AleXandrePampuri/pacara-releases/releases/download/v0.1.2/Pacara-Studio-0.1.2-Mac-Intel.dmg) | 263 MB |
 
 - **Qual é o meu Mac?** Abra o menu  → **Sobre Este Mac**. Se aparecer **Chip Apple M…**, baixe o "Apple Silicon". Se aparecer **Processador Intel**, baixe o "Intel".
 - **Depois de baixar:** Windows, siga a [seção 3](#3-instalar-no-windows). Mac, siga a [seção 3B](#3b-instalar-no-mac). Nos dois, o sistema avisa na primeira vez porque o beta ainda não tem assinatura digital. Isso é esperado.
@@ -39,11 +39,11 @@ Este repositório guarda só os instaladores, as notas de cada versão e este gu
 **Opcional: conferir se o arquivo veio inteiro.** Rode o comando do seu sistema e compare o resultado com o SHA-256 que está nas notas da versão ou no [`versions.json`](versions.json). Maiúsculas e minúsculas não importam.
 
 ```powershell
-Get-FileHash "$env:USERPROFILE\Downloads\Pacara-Studio-0.1.1-Windows-x64.exe"
+Get-FileHash "$env:USERPROFILE\Downloads\Pacara-Studio-0.1.2-Windows-x64.exe"
 ```
 
 ```bash
-shasum -a 256 ~/Downloads/Pacara-Studio-0.1.1-Mac-*.dmg
+shasum -a 256 ~/Downloads/Pacara-Studio-0.1.2-Mac-*.dmg
 ```
 
 ## 3. Instalar no Windows
@@ -86,7 +86,7 @@ A interface está em inglês neste beta. Os nomes dos botões abaixo aparecem co
 O app abre numa página que verifica quais assistentes de IA estão prontos no seu computador.
 
 - **Codex (ChatGPT):** clique em **Set up** e escolha entrar com a sua conta do ChatGPT. O navegador abre a página da OpenAI. Faça o login e volte para o app.
-- **Claude:** se ainda não estiver instalado, clique em **Install**: o instalador oficial da Anthropic roda sozinho numa janela de terminal. Depois clique em **Set up** e em **Continue with Claude**. O login abre numa janela do próprio app, sem as contas que você já usa em outros lugares. Entre na sua conta e aprove. Se a página mostrar um código, copie e cole no campo **Code from the Claude page** e clique em **Continue**. Se escolher **Continue with Google**, o login segue no Chrome, porque o Google não aceita login dentro de apps.
+- **Claude:** se ainda não estiver instalado, clique em **Install**: o instalador oficial da Anthropic roda sozinho numa janela de terminal. Depois clique em **Set up** e em **Continue with Claude**. O Pacará pergunta qual perfil do Chrome usar e abre a página do Claude nesse perfil, com as contas que você já tem lá. Entre, se a página pedir, e aprove o acesso. Volte ao Pacará: ele conecta sozinho. Só se a página mostrar um código, clique em **Did the page show a code?**, cole e clique em **Continue**.
 - Basta **um** assistente pronto. Clique em **Start**. Se quiser explorar antes, use **Start without an agent**.
 - **Projetos antigos:** se você já usa Codex ou Claude no computador, a página oferece importar projetos e conversas recentes. Marque o que quiser trazer ou deixe tudo desmarcado.
 
