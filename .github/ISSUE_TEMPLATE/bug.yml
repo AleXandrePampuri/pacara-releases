@@ -1,0 +1,60 @@
+name: Reportar problema
+description: Algo não funcionou como esperado no Pacará Studio.
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Obrigado por ajudar a testar! Esta página é pública: **não cole senhas, tokens, e-mails, nomes de clientes nem trechos de conversas privadas**.
+  - type: input
+    id: versao
+    attributes:
+      label: Versão do app
+      description: Aparece em Settings → About.
+      placeholder: "0.1.1"
+    validations:
+      required: true
+  - type: dropdown
+    id: sistema
+    attributes:
+      label: Computador
+      options:
+        - Windows 10 ou 11
+        - Mac com chip Apple (M1, M2…)
+        - Mac com processador Intel
+    validations:
+      required: true
+  - type: dropdown
+    id: assistente
+    attributes:
+      label: Assistente envolvido
+      multiple: true
+      options:
+        - Codex (ChatGPT)
+        - Claude
+        - Nenhum / não sei
+  - type: textarea
+    id: oque
+    attributes:
+      label: O que aconteceu?
+      description: O que você tentou fazer e o que apareceu na tela.
+    validations:
+      required: true
+  - type: textarea
+    id: passos
+    attributes:
+      label: Passos para repetir
+      placeholder: |
+        1. Abri Settings
+        2. Cliquei em…
+        3. Apareceu…
+  - type: textarea
+    id: esperado
+    attributes:
+      label: O que você esperava que acontecesse?
+  - type: textarea
+    id: prints
+    attributes:
+      label: Prints ou vídeo
+      description: Arraste imagens para cá. Confira antes se não aparece nada privado.

@@ -1,0 +1,29 @@
+name: Sugerir melhoria
+description: Uma ideia, algo que poderia ser mais fácil ou que está faltando.
+title: "[Sugestão] "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Esta página é pública: não cole dados privados.
+  - type: textarea
+    id: ideia
+    attributes:
+      label: Qual é a ideia?
+    validations:
+      required: true
+  - type: textarea
+    id: porque
+    attributes:
+      label: Por que ajudaria?
+      description: Que situação do seu dia a dia isso resolve.
+  - type: input
+    id: versao
+    attributes:
+      label: Versão do app (opcional)
+      placeholder: "0.1.1"
+  - type: textarea
+    id: prints
+    attributes:
+      label: Prints ou exemplos (opcional)

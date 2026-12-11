@@ -14,6 +14,7 @@ Este repositório guarda só os instaladores, as notas de cada versão e este gu
 
 - **Qual é o meu Mac?** Abra o menu  → **Sobre Este Mac**. Se aparecer **Chip Apple M…**, baixe o "Apple Silicon". Se aparecer **Processador Intel**, baixe o "Intel".
 - **Depois de baixar:** Windows, siga a [seção 3](#3-instalar-no-windows). Mac, siga a [seção 3B](#3b-instalar-no-mac). Nos dois, o sistema avisa na primeira vez porque o beta ainda não tem assinatura digital. Isso é esperado.
+- **Achou um problema ou tem uma ideia?** [🐞 Reportar problema](https://github.com/AleXandrePampuri/pacara-releases/issues/new?template=bug.yml) · [💡 Sugerir melhoria](https://github.com/AleXandrePampuri/pacara-releases/issues/new?template=sugestao.yml). Veja a [seção 8](#8-como-dar-feedback).
 - **Notas e versões anteriores:** [página de versões](https://github.com/AleXandrePampuri/pacara-releases/releases). Os dados da versão atual também estão em [`versions.json`](versions.json).
 
 ---
@@ -138,13 +139,17 @@ A desinstalação remove o app, mas **mantém os seus dados** em `%USERPROFILE%\
 
 ## 8. Como dar feedback
 
-Mande para o Alexandre:
+O jeito principal é pelo GitHub (precisa de uma conta gratuita no GitHub só para isso):
 
-- o que você tentou fazer e o que aconteceu;
-- um print da tela, se der;
-- a versão do app, que aparece em **Settings → About**.
+- **[🐞 Reportar problema](https://github.com/AleXandrePampuri/pacara-releases/issues/new?template=bug.yml):** algo quebrou ou não funcionou como esperado. O formulário pede a versão do app (em **Settings → About**), o seu sistema, o que aconteceu, os passos e prints.
+- **[💡 Sugerir melhoria](https://github.com/AleXandrePampuri/pacara-releases/issues/new?template=sugestao.yml):** ideias e coisas que poderiam ser mais fáceis.
+- **[Ver o que já foi reportado](https://github.com/AleXandrePampuri/pacara-releases/issues):** antes de abrir um novo, veja se alguém já reportou o mesmo. Se sim, comente lá ou deixe um 👍.
 
-Se o problema for técnico, os logs ficam em `%USERPROFILE%\.pacara\userdata\logs`. Envie essa pasta só se o Alexandre pedir, porque ela pode conter nomes de projetos e trechos de conversas.
+**Atenção: os reports são públicos.** Não cole senhas, tokens, e-mails, nomes de clientes nem trechos de conversas privadas, e confira os prints antes de enviar.
+
+Sem conta no GitHub? Mande para o Alexandre o que você tentou fazer, o que aconteceu, um print e a versão do app.
+
+Se o problema for técnico, os logs ficam em `%USERPROFILE%\.pacara\userdata\logs` (Mac: `~/.pacara/userdata/logs`). **Não anexe logs no GitHub.** Envie essa pasta direto ao Alexandre, e só se ele pedir, porque ela pode conter nomes de projetos e trechos de conversas.
 
 ## 9. Para assistentes de IA e automação
 
