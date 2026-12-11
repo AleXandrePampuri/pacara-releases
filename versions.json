@@ -2,8 +2,47 @@
   "app": "Pacará Studio",
   "channel": "beta",
   "guide": "https://github.com/AleXandrePampuri/pacara-releases#readme",
-  "current": "0.1.0-beta.3",
+  "current": "0.1.0",
   "releases": [
+    {
+      "version": "0.1.0",
+      "tag": "v0.1.0",
+      "date": "2026-12-11",
+      "notes": "https://github.com/AleXandrePampuri/pacara-releases/releases/tag/v0.1.0",
+      "auto_update": {
+        "windows": true,
+        "macos": false
+      },
+      "files": [
+        {
+          "os": "windows",
+          "arch": "x64",
+          "for": "Windows 10 ou 11 (64 bits)",
+          "name": "Pacara-Studio-0.1.0-Windows-x64.exe",
+          "url": "https://github.com/AleXandrePampuri/pacara-releases/releases/download/v0.1.0/Pacara-Studio-0.1.0-Windows-x64.exe",
+          "bytes": 248448091,
+          "sha256": "950f04bd77780451597ea891079f18003758886bf1d1c85288dedfc4bb9dd535"
+        },
+        {
+          "os": "macos",
+          "arch": "arm64",
+          "for": "Mac com chip Apple (M1 ou mais novo)",
+          "name": "Pacara-Studio-0.1.0-Mac-Apple-Silicon.dmg",
+          "url": "https://github.com/AleXandrePampuri/pacara-releases/releases/download/v0.1.0/Pacara-Studio-0.1.0-Mac-Apple-Silicon.dmg",
+          "bytes": 267950202,
+          "sha256": "bfd663b9c219efd01fc9f2eb9ad9cbeab8a067dca791c2472abf341502f18d5a"
+        },
+        {
+          "os": "macos",
+          "arch": "x64",
+          "for": "Mac com processador Intel",
+          "name": "Pacara-Studio-0.1.0-Mac-Intel.dmg",
+          "url": "https://github.com/AleXandrePampuri/pacara-releases/releases/download/v0.1.0/Pacara-Studio-0.1.0-Mac-Intel.dmg",
+          "bytes": 275919039,
+          "sha256": "e2b4a7418a506e6e5f2e702b168fa61302283ee91eb326edcda57aad0363923d"
+        }
+      ]
+    },
     {
       "version": "0.1.0-beta.3",
       "tag": "v0.1.0-beta.3",
@@ -41,7 +80,8 @@
           "bytes": 275892252,
           "sha256": "52f1007e9e9830f4b6c1db427172863f5d25a883cbd470ab23a7e7e7fa03aa6b"
         }
-      ]
+      ],
+      "superseded_by": "0.1.0"
     },
     {
       "version": "0.1.0-beta.2",
