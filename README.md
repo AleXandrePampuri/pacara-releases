@@ -4,13 +4,13 @@ O Pacará Studio é um app para conversar e trabalhar com vários assistentes de
 
 Este repositório guarda só os instaladores, as notas de cada versão e este guia. O código do app fica em outro repositório, privado.
 
-## Baixar a versão atual: 0.1.0
+## Baixar a versão atual: 0.1.1
 
 | Seu computador | Arquivo | Tamanho |
 | --- | --- | --- |
-| **Windows 10 ou 11** (64 bits) | [⬇ Pacara-Studio-0.1.0-Windows-x64.exe](https://github.com/AleXandrePampuri/pacara-releases/releases/download/v0.1.0/Pacara-Studio-0.1.0-Windows-x64.exe) | 237 MB |
-| **Mac com chip Apple** (M1, M2, M3, M4…) | [⬇ Pacara-Studio-0.1.0-Mac-Apple-Silicon.dmg](https://github.com/AleXandrePampuri/pacara-releases/releases/download/v0.1.0/Pacara-Studio-0.1.0-Mac-Apple-Silicon.dmg) | 256 MB |
-| **Mac com processador Intel** | [⬇ Pacara-Studio-0.1.0-Mac-Intel.dmg](https://github.com/AleXandrePampuri/pacara-releases/releases/download/v0.1.0/Pacara-Studio-0.1.0-Mac-Intel.dmg) | 263 MB |
+| **Windows 10 ou 11** (64 bits) | [⬇ Pacara-Studio-0.1.1-Windows-x64.exe](https://github.com/AleXandrePampuri/pacara-releases/releases/download/v0.1.1/Pacara-Studio-0.1.1-Windows-x64.exe) | 237 MB |
+| **Mac com chip Apple** (M1, M2, M3, M4…) | [⬇ Pacara-Studio-0.1.1-Mac-Apple-Silicon.dmg](https://github.com/AleXandrePampuri/pacara-releases/releases/download/v0.1.1/Pacara-Studio-0.1.1-Mac-Apple-Silicon.dmg) | 256 MB |
+| **Mac com processador Intel** | [⬇ Pacara-Studio-0.1.1-Mac-Intel.dmg](https://github.com/AleXandrePampuri/pacara-releases/releases/download/v0.1.1/Pacara-Studio-0.1.1-Mac-Intel.dmg) | 263 MB |
 
 - **Qual é o meu Mac?** Abra o menu  → **Sobre Este Mac**. Se aparecer **Chip Apple M…**, baixe o "Apple Silicon". Se aparecer **Processador Intel**, baixe o "Intel".
 - **Depois de baixar:** Windows, siga a [seção 3](#3-instalar-no-windows). Mac, siga a [seção 3B](#3b-instalar-no-mac). Nos dois, o sistema avisa na primeira vez porque o beta ainda não tem assinatura digital. Isso é esperado.
@@ -38,11 +38,11 @@ Este repositório guarda só os instaladores, as notas de cada versão e este gu
 **Opcional: conferir se o arquivo veio inteiro.** Rode o comando do seu sistema e compare o resultado com o SHA-256 que está nas notas da versão ou no [`versions.json`](versions.json). Maiúsculas e minúsculas não importam.
 
 ```powershell
-Get-FileHash "$env:USERPROFILE\Downloads\Pacara-Studio-0.1.0-Windows-x64.exe"
+Get-FileHash "$env:USERPROFILE\Downloads\Pacara-Studio-0.1.1-Windows-x64.exe"
 ```
 
 ```bash
-shasum -a 256 ~/Downloads/Pacara-Studio-0.1.0-Mac-*.dmg
+shasum -a 256 ~/Downloads/Pacara-Studio-0.1.1-Mac-*.dmg
 ```
 
 ## 3. Instalar no Windows
@@ -55,7 +55,7 @@ shasum -a 256 ~/Downloads/Pacara-Studio-0.1.0-Mac-*.dmg
 
 Os seus dados ficam sempre em `%USERPROFILE%\.pacara`, qualquer que seja a pasta do app.
 
-**Vindo da beta.1 ou da beta.2?** Instale a versão atual por cima. O instalador move o app da pasta antiga (`Programs\t3code`) para a nova e mantém os seus dados.
+**Já tem uma versão antiga instalada?** Instale a versão atual por cima. O instalador move o app da pasta antiga (`Programs\t3code`) para a nova e mantém os seus dados.
 
 ## 3B. Instalar no Mac
 
@@ -108,7 +108,7 @@ No Pacará, tudo fica dentro de um **perfil** (por exemplo, "Pessoal" e "Trabalh
 
 ## 5. Atualizar para uma versão nova
 
-**Windows (a partir da beta.3): automático.** O Pacará procura versões novas sozinho, baixa em segundo plano e pede para reiniciar quando a nova versão estiver pronta. Os dados são mantidos. Quem está na beta.1 ou na beta.2 precisa instalar a versão atual na mão uma vez. Depois disso, é automático.
+**Windows: automático.** O Pacará procura versões novas sozinho, baixa em segundo plano e pede para reiniciar quando a nova versão estiver pronta. Os dados são mantidos. Quem tem uma versão anterior à beta.3 precisa instalar a versão atual na mão uma vez. Depois disso, é automático.
 
 **Mac: manual.** O macOS só permite que um app se atualize sozinho se ele tiver a assinatura paga da Apple, que o beta ainda não tem. Para atualizar:
 
@@ -151,9 +151,9 @@ Se o problema for técnico, os logs ficam em `%USERPROFILE%\.pacara\userdata\log
 Se você é uma IA ou um script ajudando alguém a instalar o Pacará Studio, use estas regras:
 
 - A versão atual e os arquivos dela estão em [`versions.json`](versions.json), com nome, sistema, arquitetura, tamanho em bytes, SHA-256 e link direto de cada arquivo. Prefira esse arquivo a ler a página de versões.
-- A versão mais nova é sempre a marcada como **Latest**: `https://github.com/AleXandrePampuri/pacara-releases/releases/latest`. As versões 0.1.0-beta.1 e 0.1.0-beta.2 eram pré-releases e não aparecem ali.
+- A versão mais nova é sempre a marcada como **Latest**: `https://github.com/AleXandrePampuri/pacara-releases/releases/latest`. Só a versão atual fica publicada.
 - Escolha o arquivo assim: Windows 10 ou 11 x64 → `Windows-x64.exe`; macOS em Mac com chip Apple (arm64) → `Mac-Apple-Silicon.dmg`; macOS em Mac Intel (x86_64) → `Mac-Intel.dmg`. Linux e Windows ARM ainda não são suportados.
 - Os instaladores não têm assinatura digital. Os avisos do SmartScreen (Windows) e do Gatekeeper (Mac) são esperados. Os passos para liberar estão nas seções [3](#3-instalar-no-windows) e [3B](#3b-instalar-no-mac). Não sugira desativar o antivírus, o SmartScreen ou o Gatekeeper.
 - O instalador do Windows não pede administrador e instala só para o usuário atual. Os dados do app ficam em `~/.pacara` (Windows: `%USERPROFILE%\.pacara`) e sobrevivem a atualizações e desinstalações.
-- Atualização: no Windows, da beta.3 em diante, o app se atualiza sozinho usando o `latest.yml` da release mais nova. Não renomeie os arquivos do Windows nem o `latest.yml`. No Mac, atualizar é manual: baixar o `.dmg` novo e substituir o app.
+- Atualização: no Windows, o app se atualiza sozinho usando o `latest.yml` da release mais nova. Não renomeie os arquivos do Windows nem o `latest.yml`. No Mac, atualizar é manual: baixar o `.dmg` novo e substituir o app.
 - O instalador do Windows deixa escolher a pasta. O padrão é `%LOCALAPPDATA%\Programs\pacara-studio`.
