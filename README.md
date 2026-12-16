@@ -4,13 +4,13 @@ O Pacará Studio é um app para conversar e trabalhar com vários assistentes de
 
 Este repositório guarda só os instaladores, as notas de cada versão e este guia. O código do app fica em outro repositório, privado.
 
-## Baixar a versão atual: 0.1.2
+## Baixar a versão atual: 0.1.3
 
 | Seu computador | Arquivo | Tamanho |
 | --- | --- | --- |
-| **Windows 10 ou 11** (64 bits) | [⬇ Pacara-Studio-0.1.2-Windows-x64.exe](https://github.com/AleXandrePampuri/pacara-releases/releases/download/v0.1.2/Pacara-Studio-0.1.2-Windows-x64.exe) | 237 MB |
-| **Mac com chip Apple** (M1, M2, M3, M4…) | [⬇ Pacara-Studio-0.1.2-Mac-Apple-Silicon.dmg](https://github.com/AleXandrePampuri/pacara-releases/releases/download/v0.1.2/Pacara-Studio-0.1.2-Mac-Apple-Silicon.dmg) | 256 MB |
-| **Mac com processador Intel** | [⬇ Pacara-Studio-0.1.2-Mac-Intel.dmg](https://github.com/AleXandrePampuri/pacara-releases/releases/download/v0.1.2/Pacara-Studio-0.1.2-Mac-Intel.dmg) | 263 MB |
+| **Windows 10 ou 11** (64 bits) | [⬇ Pacara-Studio-0.1.3-Windows-x64.exe](https://github.com/AleXandrePampuri/pacara-releases/releases/download/v0.1.3/Pacara-Studio-0.1.3-Windows-x64.exe) | 237 MB |
+| **Mac com chip Apple** (M1, M2, M3, M4…) | Em breve, numa próxima versão | |
+| **Mac com processador Intel** | Em breve, numa próxima versão | |
 
 - **Qual é o meu Mac?** Abra o menu  → **Sobre Este Mac**. Se aparecer **Chip Apple M…**, baixe o "Apple Silicon". Se aparecer **Processador Intel**, baixe o "Intel".
 - **Depois de baixar:** Windows, siga a [seção 3](#3-instalar-no-windows). Mac, siga a [seção 3B](#3b-instalar-no-mac). Nos dois, o sistema avisa na primeira vez porque o beta ainda não tem assinatura digital. Isso é esperado.
@@ -39,11 +39,11 @@ Este repositório guarda só os instaladores, as notas de cada versão e este gu
 **Opcional: conferir se o arquivo veio inteiro.** Rode o comando do seu sistema e compare o resultado com o SHA-256 que está nas notas da versão ou no [`versions.json`](versions.json). Maiúsculas e minúsculas não importam.
 
 ```powershell
-Get-FileHash "$env:USERPROFILE\Downloads\Pacara-Studio-0.1.2-Windows-x64.exe"
+Get-FileHash "$env:USERPROFILE\Downloads\Pacara-Studio-0.1.3-Windows-x64.exe"
 ```
 
 ```bash
-shasum -a 256 ~/Downloads/Pacara-Studio-0.1.2-Mac-*.dmg
+shasum -a 256 ~/Downloads/Pacara-Studio-<versão>-Mac-*.dmg
 ```
 
 ## 3. Instalar no Windows

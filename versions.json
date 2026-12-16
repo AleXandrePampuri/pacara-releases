@@ -2,13 +2,13 @@
   "app": "Pacará Studio",
   "channel": "stable",
   "guide": "https://github.com/AleXandrePampuri/pacara-releases#readme",
-  "current": "0.1.2",
+  "current": "0.1.3",
   "releases": [
     {
-      "version": "0.1.2",
-      "tag": "v0.1.2",
-      "date": "2026-12-11",
-      "notes": "https://github.com/AleXandrePampuri/pacara-releases/releases/tag/v0.1.2",
+      "version": "0.1.3",
+      "tag": "v0.1.3",
+      "date": "2026-12-16",
+      "notes": "https://github.com/AleXandrePampuri/pacara-releases/releases/tag/v0.1.3",
       "auto_update": {
         "windows": true,
         "macos": false
@@ -18,31 +18,13 @@
           "os": "windows",
           "arch": "x64",
           "for": "Windows 10 ou 11 (64 bits)",
-          "name": "Pacara-Studio-0.1.2-Windows-x64.exe",
-          "url": "https://github.com/AleXandrePampuri/pacara-releases/releases/download/v0.1.2/Pacara-Studio-0.1.2-Windows-x64.exe",
-          "bytes": 248445371,
-          "sha256": "5adb5cbe0977c53543a818f7177ed61a4adb198e5aca8ec8eb3aa4f3fc37fe3f"
-        },
-        {
-          "os": "macos",
-          "arch": "arm64",
-          "for": "Mac com chip Apple (M1 ou mais novo)",
-          "name": "Pacara-Studio-0.1.2-Mac-Apple-Silicon.dmg",
-          "url": "https://github.com/AleXandrePampuri/pacara-releases/releases/download/v0.1.2/Pacara-Studio-0.1.2-Mac-Apple-Silicon.dmg",
-          "bytes": 267935674,
-          "sha256": "b4a6e0a2d3d2198bd33c0e5a11fbc240612c7f710b35b3f4019dba7d19a6054b"
-        },
-        {
-          "os": "macos",
-          "arch": "x64",
-          "for": "Mac com processador Intel",
-          "name": "Pacara-Studio-0.1.2-Mac-Intel.dmg",
-          "url": "https://github.com/AleXandrePampuri/pacara-releases/releases/download/v0.1.2/Pacara-Studio-0.1.2-Mac-Intel.dmg",
-          "bytes": 275917375,
-          "sha256": "e616f5133197cceed288e4f6a2ee40dcd39f66be328daf1d3f3f0d45094805d4"
+          "name": "Pacara-Studio-0.1.3-Windows-x64.exe",
+          "url": "https://github.com/AleXandrePampuri/pacara-releases/releases/download/v0.1.3/Pacara-Studio-0.1.3-Windows-x64.exe",
+          "bytes": 248450977,
+          "sha256": "25926677cd76d6909f7f7fd3b329e3fe5068d44eb108f620cd65dd570ecb4e46"
         }
       ]
     }
   ],
-  "notes_for_ai": "Only the current version is published. Windows builds update themselves from latest.yml in the Latest release. Mac updates are manual."
+  "notes_for_ai": "Only the current version is published. Windows builds update themselves from latest.yml in the Latest release. 0.1.3 has no Mac installers; Mac updates are manual."
 }
