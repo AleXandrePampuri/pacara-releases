@@ -4,13 +4,24 @@ O Pacará Studio é um app para conversar e trabalhar com vários assistentes de
 
 Este repositório guarda só os instaladores, as notas de cada versão e este guia. O código do app fica em outro repositório, privado.
 
-## Baixar a versão atual: 0.1.3
+## Baixar
+
+### Windows: versão 0.1.4
 
 | Seu computador | Arquivo | Tamanho |
 | --- | --- | --- |
-| **Windows 10 ou 11** (64 bits) | [⬇ Pacara-Studio-0.1.3-Windows-x64.exe](https://github.com/AleXandrePampuri/pacara-releases/releases/download/v0.1.3/Pacara-Studio-0.1.3-Windows-x64.exe) | 237 MB |
-| **Mac com chip Apple** (M1, M2, M3, M4…) | Em breve, numa próxima versão | |
-| **Mac com processador Intel** | Em breve, numa próxima versão | |
+| **Windows 10 ou 11** (64 bits) | [⬇ Pacara-Studio-0.1.4-Windows-x64.exe](https://github.com/AleXandrePampuri/pacara-releases/releases/download/v0.1.4/Pacara-Studio-0.1.4-Windows-x64.exe) | 237 MB |
+
+Quem já tem o app no Windows recebe a 0.1.4 sozinho.
+
+### Mac: ainda sem versão que funcione
+
+| Seu computador | Situação |
+| --- | --- |
+| **Mac com chip Apple** (M1, M2, M3, M4…) | Ainda não há um instalador que funcione. O último (0.1.2) fechava ao abrir e foi retirado. |
+| **Mac com processador Intel** | Ainda não há um instalador que funcione. |
+
+A versão para Mac volta a aparecer aqui assim que estiver pronta.
 
 - **Qual é o meu Mac?** Abra o menu  → **Sobre Este Mac**. Se aparecer **Chip Apple M…**, baixe o "Apple Silicon". Se aparecer **Processador Intel**, baixe o "Intel".
 - **Depois de baixar:** Windows, siga a [seção 3](#3-instalar-no-windows). Mac, siga a [seção 3B](#3b-instalar-no-mac). Nos dois, o sistema avisa na primeira vez porque o beta ainda não tem assinatura digital. Isso é esperado.
@@ -39,7 +50,7 @@ Este repositório guarda só os instaladores, as notas de cada versão e este gu
 **Opcional: conferir se o arquivo veio inteiro.** Rode o comando do seu sistema e compare o resultado com o SHA-256 que está nas notas da versão ou no [`versions.json`](versions.json). Maiúsculas e minúsculas não importam.
 
 ```powershell
-Get-FileHash "$env:USERPROFILE\Downloads\Pacara-Studio-0.1.3-Windows-x64.exe"
+Get-FileHash "$env:USERPROFILE\Downloads\Pacara-Studio-0.1.4-Windows-x64.exe"
 ```
 
 ```bash
