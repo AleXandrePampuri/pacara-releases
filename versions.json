@@ -2,13 +2,13 @@
   "app": "Pacará Studio",
   "channel": "stable",
   "guide": "https://github.com/AleXandrePampuri/pacara-releases#readme",
-  "current": "0.1.4",
+  "current": "0.1.5",
   "releases": [
     {
-      "version": "0.1.4",
-      "tag": "v0.1.4",
+      "version": "0.1.5",
+      "tag": "v0.1.5",
       "date": "2026-12-16",
-      "notes": "https://github.com/AleXandrePampuri/pacara-releases/releases/tag/v0.1.4",
+      "notes": "https://github.com/AleXandrePampuri/pacara-releases/releases/tag/v0.1.5",
       "auto_update": {
         "windows": true,
         "macos": false
@@ -18,10 +18,10 @@
           "os": "windows",
           "arch": "x64",
           "for": "Windows 10 ou 11 (64 bits)",
-          "name": "Pacara-Studio-0.1.4-Windows-x64.exe",
-          "url": "https://github.com/AleXandrePampuri/pacara-releases/releases/download/v0.1.4/Pacara-Studio-0.1.4-Windows-x64.exe",
-          "bytes": 248468084,
-          "sha256": "e60dfc45d8b7a1b102538efc33d969cc1089644cd09ce65de19f684e39ffca54"
+          "name": "Pacara-Studio-0.1.5-Windows-x64.exe",
+          "url": "https://github.com/AleXandrePampuri/pacara-releases/releases/download/v0.1.5/Pacara-Studio-0.1.5-Windows-x64.exe",
+          "bytes": 248471404,
+          "sha256": "8aac4d189ec0771b5ffc8f3de9ae0db3f428a254137dae4f3abd540dc03418c8"
         }
       ]
     }

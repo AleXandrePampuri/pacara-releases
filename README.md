@@ -6,13 +6,13 @@ Este repositório guarda só os instaladores, as notas de cada versão e este gu
 
 ## Baixar
 
-### Windows: versão 0.1.4
+### Windows: versão 0.1.5
 
 | Seu computador | Arquivo | Tamanho |
 | --- | --- | --- |
-| **Windows 10 ou 11** (64 bits) | [⬇ Pacara-Studio-0.1.4-Windows-x64.exe](https://github.com/AleXandrePampuri/pacara-releases/releases/download/v0.1.4/Pacara-Studio-0.1.4-Windows-x64.exe) | 237 MB |
+| **Windows 10 ou 11** (64 bits) | [⬇ Pacara-Studio-0.1.5-Windows-x64.exe](https://github.com/AleXandrePampuri/pacara-releases/releases/download/v0.1.5/Pacara-Studio-0.1.5-Windows-x64.exe) | 237 MB |
 
-Quem já tem o app no Windows recebe a 0.1.4 sozinho.
+Quem já tem o app no Windows recebe a 0.1.5 sozinho.
 
 ### Mac: ainda sem versão que funcione
 
@@ -50,7 +50,7 @@ A versão para Mac volta a aparecer aqui assim que estiver pronta.
 **Opcional: conferir se o arquivo veio inteiro.** Rode o comando do seu sistema e compare o resultado com o SHA-256 que está nas notas da versão ou no [`versions.json`](versions.json). Maiúsculas e minúsculas não importam.
 
 ```powershell
-Get-FileHash "$env:USERPROFILE\Downloads\Pacara-Studio-0.1.4-Windows-x64.exe"
+Get-FileHash "$env:USERPROFILE\Downloads\Pacara-Studio-0.1.5-Windows-x64.exe"
 ```
 
 ```bash
