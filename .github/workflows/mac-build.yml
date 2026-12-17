@@ -31,7 +31,8 @@ concurrency:
 jobs:
   build:
     name: DMG (${{ matrix.arch }})
-    runs-on: macos-26
+    # The x64 build runs the packaged app once; under Rosetta that times out.
+    runs-on: ${{ matrix.arch == 'x64' && 'macos-15-intel' || 'macos-26' }}
     timeout-minutes: 90
     strategy:
       fail-fast: false
