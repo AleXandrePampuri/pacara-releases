@@ -2,8 +2,29 @@
   "app": "Pacará Studio",
   "channel": "stable",
   "guide": "https://github.com/AleXandrePampuri/pacara-releases#readme",
-  "current": "0.2.0",
+  "current": "0.3.0",
   "releases": [
+    {
+      "version": "0.3.0",
+      "tag": "v0.3.0",
+      "date": "2026-12-17",
+      "notes": "https://github.com/AleXandrePampuri/pacara-releases/releases/tag/v0.3.0",
+      "auto_update": {
+        "windows": true,
+        "macos": false
+      },
+      "files": [
+        {
+          "os": "windows",
+          "arch": "x64",
+          "for": "Windows 10 ou 11 (64 bits)",
+          "name": "Pacara-Studio-0.3.0-Windows-x64.exe",
+          "url": "https://github.com/AleXandrePampuri/pacara-releases/releases/download/v0.3.0/Pacara-Studio-0.3.0-Windows-x64.exe",
+          "bytes": 248960973,
+          "sha256": "c5f75e5ed6e7bbc6651d210c876d8610bdaf725671784bca5ea4475c3f39fed7"
+        }
+      ]
+    },
     {
       "version": "0.2.0",
       "tag": "v0.2.0",
