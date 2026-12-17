@@ -14,14 +14,14 @@ Este repositório guarda só os instaladores, as notas de cada versão e este gu
 
 Quem já tem o app no Windows recebe a 0.3.0 sozinho.
 
-### Mac: ainda sem versão que funcione
+### Mac: versão 0.3.0
 
-| Seu computador | Situação |
-| --- | --- |
-| **Mac com chip Apple** (M1, M2, M3, M4…) | Ainda não há um instalador que funcione. O último (0.1.2) fechava ao abrir e foi retirado. |
-| **Mac com processador Intel** | Ainda não há um instalador que funcione. |
+| Seu computador | Arquivo | Tamanho |
+| --- | --- | --- |
+| **Mac com chip Apple** (M1, M2, M3, M4…) | [⬇ Pacara-Studio-0.3.0-Mac-Apple-Silicon.dmg](https://github.com/AleXandrePampuri/pacara-releases/releases/download/v0.3.0/Pacara-Studio-0.3.0-Mac-Apple-Silicon.dmg) | 255 MB |
+| **Mac com processador Intel** | [⬇ Pacara-Studio-0.3.0-Mac-Intel.dmg](https://github.com/AleXandrePampuri/pacara-releases/releases/download/v0.3.0/Pacara-Studio-0.3.0-Mac-Intel.dmg) | 263 MB |
 
-A versão para Mac volta a aparecer aqui assim que estiver pronta.
+No Mac, o app aparece como **Pacara Studio (Beta)** (sem acento no nome do arquivo) e a atualização é manual (veja a [seção 5](#5-atualizar-para-uma-versão-nova)).
 
 - **Qual é o meu Mac?** Abra o menu  → **Sobre Este Mac**. Se aparecer **Chip Apple M…**, baixe o "Apple Silicon". Se aparecer **Processador Intel**, baixe o "Intel".
 - **Depois de baixar:** Windows, siga a [seção 3](#3-instalar-no-windows). Mac, siga a [seção 3B](#3b-instalar-no-mac). Nos dois, o sistema avisa na primeira vez porque o beta ainda não tem assinatura digital. Isso é esperado.
@@ -75,7 +75,7 @@ O app para Mac ainda não tem assinatura da Apple. Por isso, o macOS bloqueia a 
 
 1. Dê dois cliques no arquivo `.dmg` baixado. Abre uma janela com o ícone do Pacará Studio.
 2. Arraste o ícone para a pasta **Aplicativos** (Applications) e feche a janela.
-3. Abra a pasta **Aplicativos** e dê dois cliques em **Pacará Studio (Beta)**. O macOS vai avisar que não pôde verificar o app. Clique em **OK** ou **Concluído**. **Não** clique em "Mover para o Lixo".
+3. Abra a pasta **Aplicativos** e dê dois cliques em **Pacara Studio (Beta)**. O macOS vai avisar que não pôde verificar o app. Clique em **OK** ou **Concluído**. **Não** clique em "Mover para o Lixo".
 4. Abra o menu  → **Ajustes do Sistema** → **Privacidade e Segurança**. Role até o fim da página.
 5. Na mensagem sobre o Pacará Studio, clique em **Abrir Mesmo Assim** e confirme com a senha do Mac ou o Touch ID. Se o seu usuário não for administrador, o macOS pode pedir a senha de quem administra o Mac.
 6. Pronto. Das próximas vezes, o app abre normalmente pelo Launchpad ou pela pasta Aplicativos.
@@ -83,7 +83,7 @@ O app para Mac ainda não tem assinatura da Apple. Por isso, o macOS bloqueia a 
 **Se aparecer "está danificado e não pode ser aberto":** abra o app **Terminal**, cole o comando abaixo, aperte Enter e tente abrir de novo.
 
 ```bash
-xattr -dr com.apple.quarantine "/Applications/Pacará Studio (Beta).app"
+xattr -dr com.apple.quarantine "/Applications/Pacara Studio (Beta).app"
 ```
 
 No Mac, os seus dados ficam em `~/.pacara`, dentro da sua pasta de usuário.
@@ -133,7 +133,7 @@ No Windows, se quiser atualizar na mão, rode o instalador novo por cima, como n
 ## 6. Desinstalar
 
 - **Windows:** abra **Configurações do Windows → Aplicativos → Aplicativos instalados**, procure **Pacará Studio (Beta)**, clique nos três pontinhos e depois em **Desinstalar**.
-- **Mac:** feche o app e arraste **Pacará Studio (Beta)** da pasta **Aplicativos** para o Lixo.
+- **Mac:** feche o app e arraste **Pacara Studio (Beta)** da pasta **Aplicativos** para o Lixo.
 
 A desinstalação remove o app, mas **mantém os seus dados** em `%USERPROFILE%\.pacara` (Windows) ou `~/.pacara` (Mac). Para apagar tudo, apague essa pasta também. Isso não pode ser desfeito.
 
