@@ -34,6 +34,8 @@ jobs:
     # The x64 build runs the packaged app once; under Rosetta that times out.
     runs-on: ${{ matrix.arch == 'x64' && 'macos-15-intel' || 'macos-26' }}
     timeout-minutes: 90
+    permissions:
+      contents: write
     strategy:
       fail-fast: false
       matrix:
@@ -159,28 +161,19 @@ jobs:
           if-no-files-found: error
           retention-days: 7
 
-  attach:
-    name: Attach DMGs to the release
-    needs: build
-    if: inputs.release_tag != ''
-    runs-on: ubuntu-latest
-    permissions:
-      contents: write
-    steps:
-      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
-        with:
-          pattern: mac-dmg-${{ inputs.version }}-*
-          path: dmg
-      - name: Rename and upload
+      # Each Mac goes up as soon as its own DMG is ready, so Apple never waits for Intel.
+      - name: Attach DMG to the release
+        if: inputs.release_tag != ''
+        shell: bash
         env:
           GH_TOKEN: ${{ github.token }}
           V: ${{ inputs.version }}
           TAG: ${{ inputs.release_tag }}
+          NAME: ${{ matrix.arch == 'arm64' && 'Mac-Apple-Silicon' || 'Mac-Intel' }}
         run: |
           set -euo pipefail
-          mkdir out
-          cp dmg/mac-dmg-$V-arm64/*.dmg "out/Pacara-Studio-$V-Mac-Apple-Silicon.dmg"
-          cp dmg/mac-dmg-$V-x64/*.dmg "out/Pacara-Studio-$V-Mac-Intel.dmg"
-          ls -l out
-          sha256sum out/*.dmg
-          gh release upload "$TAG" out/*.dmg --repo "$GITHUB_REPOSITORY" --clobber
+          out="$RUNNER_TEMP/Pacara-Studio-$V-$NAME.dmg"
+          cp release/*.dmg "$out"
+          ls -l "$out"
+          shasum -a 256 "$out"
+          gh release upload "$TAG" "$out" --repo "$GITHUB_REPOSITORY" --clobber
