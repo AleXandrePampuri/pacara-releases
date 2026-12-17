@@ -31,6 +31,15 @@
           "url": "https://github.com/AleXandrePampuri/pacara-releases/releases/download/v0.3.1/Pacara-Studio-0.3.1-Mac-Apple-Silicon.dmg",
           "bytes": 267284586,
           "sha256": "0aaf43470be7fd8f0106ddc1a2169236c04ddb29b751ee0c9766cc3d6086567a"
+        },
+        {
+          "os": "macos",
+          "arch": "x64",
+          "for": "Mac com processador Intel",
+          "name": "Pacara-Studio-0.3.1-Mac-Intel.dmg",
+          "url": "https://github.com/AleXandrePampuri/pacara-releases/releases/download/v0.3.1/Pacara-Studio-0.3.1-Mac-Intel.dmg",
+          "bytes": 276058269,
+          "sha256": "2ed096f4cd1b3a3cf95d7c6decfaf35cc433728b229a29a2bedb8ffc405e0e77"
         }
       ]
     },
