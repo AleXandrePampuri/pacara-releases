@@ -2,8 +2,29 @@
   "app": "Pacará Studio",
   "channel": "stable",
   "guide": "https://github.com/AleXandrePampuri/pacara-releases#readme",
-  "current": "0.1.5",
+  "current": "0.2.0",
   "releases": [
+    {
+      "version": "0.2.0",
+      "tag": "v0.2.0",
+      "date": "2026-12-17",
+      "notes": "https://github.com/AleXandrePampuri/pacara-releases/releases/tag/v0.2.0",
+      "auto_update": {
+        "windows": true,
+        "macos": false
+      },
+      "files": [
+        {
+          "os": "windows",
+          "arch": "x64",
+          "for": "Windows 10 ou 11 (64 bits)",
+          "name": "Pacara-Studio-0.2.0-Windows-x64.exe",
+          "url": "https://github.com/AleXandrePampuri/pacara-releases/releases/download/v0.2.0/Pacara-Studio-0.2.0-Windows-x64.exe",
+          "bytes": 248940099,
+          "sha256": "80e0621d1ec9eb461c9e4908b1c9c4cb778b4103b098c0a7f51d7d138584bcd6"
+        }
+      ]
+    },
     {
       "version": "0.1.5",
       "tag": "v0.1.5",
@@ -26,5 +47,5 @@
       ]
     }
   ],
-  "notes_for_ai": "Only the current version is published. Windows builds update themselves from latest.yml in the Latest release. There is no working Mac installer: 0.1.2's DMGs crashed on launch and were removed; Mac builds wait for the owner's request."
+  "notes_for_ai": "The current version and the previous minor line stay published. Windows builds update themselves from latest.yml in the Latest release. There is no working Mac installer: 0.1.2's DMGs crashed on launch and were removed; Mac builds wait for the owner's request."
 }

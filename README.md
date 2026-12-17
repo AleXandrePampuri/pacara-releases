@@ -6,13 +6,13 @@ Este repositório guarda só os instaladores, as notas de cada versão e este gu
 
 ## Baixar
 
-### Windows: versão 0.1.5
+### Windows: versão 0.2.0
 
 | Seu computador | Arquivo | Tamanho |
 | --- | --- | --- |
-| **Windows 10 ou 11** (64 bits) | [⬇ Pacara-Studio-0.1.5-Windows-x64.exe](https://github.com/AleXandrePampuri/pacara-releases/releases/download/v0.1.5/Pacara-Studio-0.1.5-Windows-x64.exe) | 237 MB |
+| **Windows 10 ou 11** (64 bits) | [⬇ Pacara-Studio-0.2.0-Windows-x64.exe](https://github.com/AleXandrePampuri/pacara-releases/releases/download/v0.2.0/Pacara-Studio-0.2.0-Windows-x64.exe) | 237 MB |
 
-Quem já tem o app no Windows recebe a 0.1.5 sozinho.
+Quem já tem o app no Windows recebe a 0.2.0 sozinho.
 
 ### Mac: ainda sem versão que funcione
 
@@ -50,7 +50,7 @@ A versão para Mac volta a aparecer aqui assim que estiver pronta.
 **Opcional: conferir se o arquivo veio inteiro.** Rode o comando do seu sistema e compare o resultado com o SHA-256 que está nas notas da versão ou no [`versions.json`](versions.json). Maiúsculas e minúsculas não importam.
 
 ```powershell
-Get-FileHash "$env:USERPROFILE\Downloads\Pacara-Studio-0.1.5-Windows-x64.exe"
+Get-FileHash "$env:USERPROFILE\Downloads\Pacara-Studio-0.2.0-Windows-x64.exe"
 ```
 
 ```bash
@@ -167,7 +167,7 @@ Se o problema for técnico, os logs ficam em `%USERPROFILE%\.pacara\userdata\log
 Se você é uma IA ou um script ajudando alguém a instalar o Pacará Studio, use estas regras:
 
 - A versão atual e os arquivos dela estão em [`versions.json`](versions.json), com nome, sistema, arquitetura, tamanho em bytes, SHA-256 e link direto de cada arquivo. Prefira esse arquivo a ler a página de versões.
-- A versão mais nova é sempre a marcada como **Latest**: `https://github.com/AleXandrePampuri/pacara-releases/releases/latest`. Só a versão atual fica publicada.
+- A versão mais nova é sempre a marcada como **Latest**: `https://github.com/AleXandrePampuri/pacara-releases/releases/latest`. A versão atual é a do `versions.json`; versões anteriores de outra linha (como a 0.1.5) continuam publicadas.
 - Escolha o arquivo assim: Windows 10 ou 11 x64 → `Windows-x64.exe`; macOS em Mac com chip Apple (arm64) → `Mac-Apple-Silicon.dmg`; macOS em Mac Intel (x86_64) → `Mac-Intel.dmg`. Linux e Windows ARM ainda não são suportados.
 - Os instaladores não têm assinatura digital. Os avisos do SmartScreen (Windows) e do Gatekeeper (Mac) são esperados. Os passos para liberar estão nas seções [3](#3-instalar-no-windows) e [3B](#3b-instalar-no-mac). Não sugira desativar o antivírus, o SmartScreen ou o Gatekeeper.
 - O instalador do Windows não pede administrador e instala só para o usuário atual. Os dados do app ficam em `~/.pacara` (Windows: `%USERPROFILE%\.pacara`) e sobrevivem a atualizações e desinstalações.
