@@ -22,6 +22,33 @@
           "url": "https://github.com/AleXandrePampuri/pacara-releases/releases/download/v0.4.0/Pacara-Studio-0.4.0-Windows-x64.exe",
           "bytes": 249044675,
           "sha256": "0db477653948785de1a0ef90f629777a7a81f7642e0a277aa920a9634a1c27f8"
+        },
+        {
+          "os": "linux",
+          "arch": "x64",
+          "for": "Ubuntu 64 bits (x64)",
+          "name": "Pacara-Studio-0.4.0-Ubuntu-x64.deb",
+          "url": "https://github.com/AleXandrePampuri/pacara-releases/releases/download/v0.4.0/Pacara-Studio-0.4.0-Ubuntu-x64.deb",
+          "bytes": 245744880,
+          "sha256": "4309710f0df3cc8da27eebce25c09b51de47a0a44172a7a1348c9c57074d1e84"
+        },
+        {
+          "os": "macos",
+          "arch": "arm64",
+          "for": "Mac com chip Apple (M1 ou mais novo)",
+          "name": "Pacara-Studio-0.4.0-Mac-Apple-Silicon.dmg",
+          "url": "https://github.com/AleXandrePampuri/pacara-releases/releases/download/v0.4.0/Pacara-Studio-0.4.0-Mac-Apple-Silicon.dmg",
+          "bytes": 267391387,
+          "sha256": "06f9717658d2ae20f1fd05c8f1110ce284ea27104a6361c6994b53a3ba42e43b"
+        },
+        {
+          "os": "macos",
+          "arch": "x64",
+          "for": "Mac com processador Intel",
+          "name": "Pacara-Studio-0.4.0-Mac-Intel.dmg",
+          "url": "https://github.com/AleXandrePampuri/pacara-releases/releases/download/v0.4.0/Pacara-Studio-0.4.0-Mac-Intel.dmg",
+          "bytes": 276160622,
+          "sha256": "cc6674225aeeb0b01c72961ea87d38e6b8cc30136a45188ac7263bc5c816908e"
         }
       ]
     },
@@ -107,5 +134,5 @@
       ]
     }
   ],
-  "notes_for_ai": "The current version and the previous minor line stay published. Windows builds update themselves from latest.yml in the Latest release. Mac DMGs (unsigned, ad hoc signed, no auto-update) exist from 0.3.0 on; they are built by .github/workflows/mac-build.yml in this repo and the app is named 'Pacara Studio (Beta)' on Mac."
+  "notes_for_ai": "The current version and the previous minor line stay published. Windows builds update themselves from latest.yml in the Latest release. Mac DMGs (unsigned, ad hoc signed, no auto-update) exist from 0.3.0 on and the Ubuntu .deb from 0.4.0 on (update feed: latest-linux.yml); Mac DMGs are built by .github/workflows/mac-build.yml in this repo and the app is named 'Pacara Studio (Beta)' on Mac."
 }

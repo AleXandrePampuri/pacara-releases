@@ -188,4 +188,14 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
           TAG: ${{ inputs.release_tag }}
-        run: gh release upload "$TAG" deb/*.deb --repo "$GITHUB_REPOSITORY" --clobber
+          V: ${{ inputs.version }}
+        # The app's update check reads latest-linux.yml from the latest release.
+        run: |
+          set -euo pipefail
+          cd deb
+          name=$(ls *.deb)
+          sum=$(openssl dgst -sha512 -binary "$name" | base64 -w0)
+          printf 'version: %s\nfiles:\n  - url: %s\n    sha512: %s\n    size: %s\npath: %s\nsha512: %s\nreleaseDate: "%s"\n' \
+            "$V" "$name" "$sum" "$(stat -c %s "$name")" "$name" "$sum" "$(date -u +%Y-%m-%dT%H:%M:%S.000Z)" > latest-linux.yml
+          cat latest-linux.yml
+          gh release upload "$TAG" "$name" latest-linux.yml --repo "$GITHUB_REPOSITORY" --clobber
