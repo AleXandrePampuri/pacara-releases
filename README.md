@@ -6,20 +6,20 @@ Este repositório guarda só os instaladores, as notas de cada versão e este gu
 
 ## Baixar
 
-### Windows: versão 0.3.1
+### Windows: versão 0.3.2
 
 | Seu computador | Arquivo | Tamanho |
 | --- | --- | --- |
-| **Windows 10 ou 11** (64 bits) | [⬇ Pacara-Studio-0.3.1-Windows-x64.exe](https://github.com/AleXandrePampuri/pacara-releases/releases/download/v0.3.1/Pacara-Studio-0.3.1-Windows-x64.exe) | 237 MB |
+| **Windows 10 ou 11** (64 bits) | [⬇ Pacara-Studio-0.3.2-Windows-x64.exe](https://github.com/AleXandrePampuri/pacara-releases/releases/download/v0.3.2/Pacara-Studio-0.3.2-Windows-x64.exe) | 237 MB |
 
-Quem já tem o app no Windows recebe a 0.3.1 sozinho.
+Quem já tem o app no Windows recebe a 0.3.2 sozinho.
 
-### Mac: versão 0.3.1
+### Mac: versão 0.3.2
 
 | Seu computador | Arquivo | Tamanho |
 | --- | --- | --- |
-| **Mac com chip Apple** (M1, M2, M3, M4…) | [⬇ Pacara-Studio-0.3.1-Mac-Apple-Silicon.dmg](https://github.com/AleXandrePampuri/pacara-releases/releases/download/v0.3.1/Pacara-Studio-0.3.1-Mac-Apple-Silicon.dmg) | 255 MB |
-| **Mac com processador Intel** | [⬇ Pacara-Studio-0.3.1-Mac-Intel.dmg](https://github.com/AleXandrePampuri/pacara-releases/releases/download/v0.3.1/Pacara-Studio-0.3.1-Mac-Intel.dmg) | 263 MB |
+| **Mac com chip Apple** (M1, M2, M3, M4…) | [⬇ Pacara-Studio-0.3.2-Mac-Apple-Silicon.dmg](https://github.com/AleXandrePampuri/pacara-releases/releases/download/v0.3.2/Pacara-Studio-0.3.2-Mac-Apple-Silicon.dmg) | 255 MB |
+| **Mac com processador Intel** | [⬇ Pacara-Studio-0.3.2-Mac-Intel.dmg](https://github.com/AleXandrePampuri/pacara-releases/releases/download/v0.3.2/Pacara-Studio-0.3.2-Mac-Intel.dmg) | 263 MB |
 
 No Mac, o app aparece como **Pacara Studio (Beta)** (sem acento no nome do arquivo) e a atualização é manual (veja a [seção 5](#5-atualizar-para-uma-versão-nova)).
 
@@ -50,7 +50,7 @@ No Mac, o app aparece como **Pacara Studio (Beta)** (sem acento no nome do arqui
 **Opcional: conferir se o arquivo veio inteiro.** Rode o comando do seu sistema e compare o resultado com o SHA-256 que está nas notas da versão ou no [`versions.json`](versions.json). Maiúsculas e minúsculas não importam.
 
 ```powershell
-Get-FileHash "$env:USERPROFILE\Downloads\Pacara-Studio-0.3.1-Windows-x64.exe"
+Get-FileHash "$env:USERPROFILE\Downloads\Pacara-Studio-0.3.2-Windows-x64.exe"
 ```
 
 ```bash
