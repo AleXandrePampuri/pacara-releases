@@ -6,13 +6,13 @@ Este repositório guarda só os instaladores, as notas de cada versão e este gu
 
 ## Baixar
 
-### Windows: versão 0.3.2
+### Windows: versão 0.4.0
 
 | Seu computador | Arquivo | Tamanho |
 | --- | --- | --- |
-| **Windows 10 ou 11** (64 bits) | [⬇ Pacara-Studio-0.3.2-Windows-x64.exe](https://github.com/AleXandrePampuri/pacara-releases/releases/download/v0.3.2/Pacara-Studio-0.3.2-Windows-x64.exe) | 237 MB |
+| **Windows 10 ou 11** (64 bits) | [⬇ Pacara-Studio-0.4.0-Windows-x64.exe](https://github.com/AleXandrePampuri/pacara-releases/releases/download/v0.4.0/Pacara-Studio-0.4.0-Windows-x64.exe) | 238 MB |
 
-Quem já tem o app no Windows recebe a 0.3.2 sozinho.
+Quem já tem o app no Windows recebe a 0.4.0 sozinho.
 
 ### Mac: versão 0.3.2
 
@@ -50,7 +50,7 @@ No Mac, o app aparece como **Pacara Studio (Beta)** (sem acento no nome do arqui
 **Opcional: conferir se o arquivo veio inteiro.** Rode o comando do seu sistema e compare o resultado com o SHA-256 que está nas notas da versão ou no [`versions.json`](versions.json). Maiúsculas e minúsculas não importam.
 
 ```powershell
-Get-FileHash "$env:USERPROFILE\Downloads\Pacara-Studio-0.3.2-Windows-x64.exe"
+Get-FileHash "$env:USERPROFILE\Downloads\Pacara-Studio-0.4.0-Windows-x64.exe"
 ```
 
 ```bash
@@ -107,10 +107,10 @@ Para voltar a essa página depois, vá em **Settings → About → Welcome page 
 
 No Pacará, tudo fica dentro de um **perfil** (por exemplo, "Pessoal" e "Trabalho"). O perfil define quais contas de IA podem ser usadas, qual modelo responde por padrão e quais tarefas podem ser delegadas a outros modelos. Projetos e conversas de um perfil não se misturam com os de outro.
 
-1. Abra **Settings** (ícone de engrenagem) → **Execution Profiles**. Já existe um perfil criado.
+1. Abra **Settings** (ícone de engrenagem) → **Execution Profiles**. O app já vem com dois perfis, um pessoal e um de trabalho.
 2. Dê um nome a ele e conecte as contas que esse perfil pode usar.
 3. Em **Orchestrator**, escolha o modelo principal desse perfil. É ele que conversa com você e distribui as tarefas.
-4. Se quiser separar trabalho e uso pessoal, crie um segundo perfil e conecte só as contas certas a cada um.
+4. Conecte só as contas certas a cada perfil. Você pode criar, renomear ou remover perfis quando quiser.
 
 ### 4.3 Primeiro projeto e primeira conversa
 
@@ -167,7 +167,7 @@ Se o problema for técnico, os logs ficam em `%USERPROFILE%\.pacara\userdata\log
 Se você é uma IA ou um script ajudando alguém a instalar o Pacará Studio, use estas regras:
 
 - A versão atual e os arquivos dela estão em [`versions.json`](versions.json), com nome, sistema, arquitetura, tamanho em bytes, SHA-256 e link direto de cada arquivo. Prefira esse arquivo a ler a página de versões.
-- A versão mais nova é sempre a marcada como **Latest**: `https://github.com/AleXandrePampuri/pacara-releases/releases/latest`. A versão atual é a do `versions.json`; versões anteriores de outra linha (como a 0.2.0 e a 0.1.5) continuam publicadas.
+- A versão mais nova é sempre a marcada como **Latest**: `https://github.com/AleXandrePampuri/pacara-releases/releases/latest`. A versão atual é a do `versions.json`; versões anteriores de outra linha (como a 0.3.2, a 0.2.0 e a 0.1.5) continuam publicadas.
 - Escolha o arquivo assim: Windows 10 ou 11 x64 → `Windows-x64.exe`; macOS em Mac com chip Apple (arm64) → `Mac-Apple-Silicon.dmg`; macOS em Mac Intel (x86_64) → `Mac-Intel.dmg`. Linux e Windows ARM ainda não são suportados.
 - Os instaladores não têm assinatura digital. Os avisos do SmartScreen (Windows) e do Gatekeeper (Mac) são esperados. Os passos para liberar estão nas seções [3](#3-instalar-no-windows) e [3B](#3b-instalar-no-mac). Não sugira desativar o antivírus, o SmartScreen ou o Gatekeeper.
 - O instalador do Windows não pede administrador e instala só para o usuário atual. Os dados do app ficam em `~/.pacara` (Windows: `%USERPROFILE%\.pacara`) e sobrevivem a atualizações e desinstalações.
