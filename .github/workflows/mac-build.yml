@@ -38,7 +38,7 @@ jobs:
     name: DMG (${{ matrix.arch }})
     # The x64 build runs the packaged app once; under Rosetta that times out.
     runs-on: ${{ matrix.arch == 'x64' && 'macos-15-intel' || 'macos-26' }}
-    timeout-minutes: 90
+    timeout-minutes: 180
     permissions:
       contents: write
     strategy:
@@ -181,12 +181,16 @@ jobs:
           cp release/*.dmg "$out"
           ls -l "$out"
           shasum -a 256 "$out"
-          # The owner publishes Mac M before Mac Intel; Intel waits up to an hour for it.
-          if [ "$NAME" = Mac-Intel ]; then
-            for _ in $(seq 1 60); do
-              gh release view "$TAG" --repo "$GITHUB_REPOSITORY" --json assets --jq '.assets[].name' \
-                | grep -q 'Mac-Apple-Silicon.dmg$' && break
-              sleep 60
-            done
-          fi
+          # The owner publishes in this order: Windows, Ubuntu, Mac M, Mac Intel.
+          case "$NAME" in
+            Mac-Apple-Silicon) previous='Ubuntu-x64.deb$' ;;
+            *) previous='Mac-Apple-Silicon.dmg$' ;;
+          esac
+          ready=no
+          for _ in $(seq 1 90); do
+            if gh release view "$TAG" --repo "$GITHUB_REPOSITORY" --json assets --jq '.assets[].name' \
+              | grep -q "$previous"; then ready=yes; break; fi
+            sleep 60
+          done
+          [ "$ready" = yes ] || { echo "::error::the previous installer is not in the release yet"; exit 1; }
           gh release upload "$TAG" "$out" --repo "$GITHUB_REPOSITORY" --clobber
