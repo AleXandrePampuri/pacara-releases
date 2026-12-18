@@ -20,12 +20,17 @@ on:
         description: "Release onde anexar os DMGs (vazio = não anexar)"
         type: string
         default: ""
+      arch:
+        description: "Qual Mac gerar"
+        type: choice
+        options: [both, arm64, x64]
+        default: both
 
 permissions:
   contents: read
 
 concurrency:
-  group: mac-build-${{ inputs.version }}
+  group: mac-build-${{ inputs.version }}-${{ inputs.arch }}
   cancel-in-progress: false
 
 jobs:
@@ -39,7 +44,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        arch: [arm64, x64]
+        arch: ${{ fromJSON(inputs.arch == 'both' && '["arm64","x64"]' || format('["{0}"]', inputs.arch)) }}
     defaults:
       run:
         working-directory: src
@@ -176,4 +181,12 @@ jobs:
           cp release/*.dmg "$out"
           ls -l "$out"
           shasum -a 256 "$out"
+          # The owner publishes Mac M before Mac Intel; Intel waits up to an hour for it.
+          if [ "$NAME" = Mac-Intel ]; then
+            for _ in $(seq 1 60); do
+              gh release view "$TAG" --repo "$GITHUB_REPOSITORY" --json assets --jq '.assets[].name' \
+                | grep -q 'Mac-Apple-Silicon.dmg$' && break
+              sleep 60
+            done
+          fi
           gh release upload "$TAG" "$out" --repo "$GITHUB_REPOSITORY" --clobber
