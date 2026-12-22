@@ -14,11 +14,11 @@ Este repositório guarda só os instaladores, as notas de cada versão e este gu
 
 Quem já tem o app no Windows recebe a 0.4.3 sozinho.
 
-### Ubuntu: versão 0.4.2
+### Ubuntu: versão 0.4.3
 
 | Seu computador | Arquivo | Tamanho |
 | --- | --- | --- |
-| **Ubuntu 22.04 ou mais novo** (64 bits) | [⬇ Pacara-Studio-0.4.2-Ubuntu-x64.deb](https://github.com/AleXandrePampuri/pacara-releases/releases/download/v0.4.2/Pacara-Studio-0.4.2-Ubuntu-x64.deb) | 234 MB |
+| **Ubuntu 22.04 ou mais novo** (64 bits) | [⬇ Pacara-Studio-0.4.3-Ubuntu-x64.deb](https://github.com/AleXandrePampuri/pacara-releases/releases/download/v0.4.3/Pacara-Studio-0.4.3-Ubuntu-x64.deb) | 234 MB |
 
 Para instalar, veja a [seção 3C](#3c-instalar-no-ubuntu).
 
@@ -102,7 +102,7 @@ No Mac, os seus dados ficam em `~/.pacara`, dentro da sua pasta de usuário.
 1. Abra o **Terminal** e rode o comando abaixo. Ele pede a sua senha.
 
 ```bash
-sudo apt install ~/Downloads/Pacara-Studio-0.4.2-Ubuntu-x64.deb
+sudo apt install ~/Downloads/Pacara-Studio-0.4.3-Ubuntu-x64.deb
 ```
 
 2. Procure por **Pacará Studio (Beta)** no menu de aplicativos, ou rode `pacara-studio` no Terminal.
