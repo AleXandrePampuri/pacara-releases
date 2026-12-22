@@ -31,54 +31,24 @@
           "url": "https://github.com/AleXandrePampuri/pacara-releases/releases/download/v0.4.2/Pacara-Studio-0.4.2-Ubuntu-x64.deb",
           "bytes": 245563048,
           "sha256": "47ed045d6626f9838cd039443ce31d582e4839c39f8817712ceca10b6b724441"
-        }
-      ]
-    },
-    {
-      "version": "0.4.1",
-      "tag": "v0.4.1",
-      "date": "2026-12-18",
-      "notes": "https://github.com/AleXandrePampuri/pacara-releases/releases/tag/v0.4.1",
-      "auto_update": {
-        "windows": true,
-        "macos": false
-      },
-      "files": [
-        {
-          "os": "windows",
-          "arch": "x64",
-          "for": "Windows 10 ou 11 (64 bits)",
-          "name": "Pacara-Studio-0.4.1-Windows-x64.exe",
-          "url": "https://github.com/AleXandrePampuri/pacara-releases/releases/download/v0.4.1/Pacara-Studio-0.4.1-Windows-x64.exe",
-          "bytes": 249042609,
-          "sha256": "81acde1aa065f55c0e74b1999ca2ff2b622f9a650f7ed8ca8561e7c04c703955"
-        },
-        {
-          "os": "linux",
-          "arch": "x64",
-          "for": "Ubuntu 64 bits (x64)",
-          "name": "Pacara-Studio-0.4.1-Ubuntu-x64.deb",
-          "url": "https://github.com/AleXandrePampuri/pacara-releases/releases/download/v0.4.1/Pacara-Studio-0.4.1-Ubuntu-x64.deb",
-          "bytes": 245577160,
-          "sha256": "286a06bc11c9176804fe2ef691fe920c974041862a7fd90003cffc5ee93b71e3"
         },
         {
           "os": "macos",
           "arch": "arm64",
           "for": "Mac com chip Apple (M1 ou mais novo)",
-          "name": "Pacara-Studio-0.4.1-Mac-Apple-Silicon.dmg",
-          "url": "https://github.com/AleXandrePampuri/pacara-releases/releases/download/v0.4.1/Pacara-Studio-0.4.1-Mac-Apple-Silicon.dmg",
-          "bytes": 266791864,
-          "sha256": "9a4b03063bf1b453501e8ffa918c9386f70fd3f6d7e73ecd2b639816f78cd53b"
+          "name": "Pacara-Studio-0.4.2-Mac-Apple-Silicon.dmg",
+          "url": "https://github.com/AleXandrePampuri/pacara-releases/releases/download/v0.4.2/Pacara-Studio-0.4.2-Mac-Apple-Silicon.dmg",
+          "bytes": 266762697,
+          "sha256": "606f5019295ff22c45a558a3c24dd58196eb838a72f5aaf55f190281069890a1"
         },
         {
           "os": "macos",
           "arch": "x64",
           "for": "Mac com processador Intel",
-          "name": "Pacara-Studio-0.4.1-Mac-Intel.dmg",
-          "url": "https://github.com/AleXandrePampuri/pacara-releases/releases/download/v0.4.1/Pacara-Studio-0.4.1-Mac-Intel.dmg",
-          "bytes": 275537393,
-          "sha256": "29a04ba315e077747890a1bc798a0171baa1a5ff6dd770e277c3bf1bdc2922bd"
+          "name": "Pacara-Studio-0.4.2-Mac-Intel.dmg",
+          "url": "https://github.com/AleXandrePampuri/pacara-releases/releases/download/v0.4.2/Pacara-Studio-0.4.2-Mac-Intel.dmg",
+          "bytes": 275507767,
+          "sha256": "a010c27f0bdb767bcf34c07b4b00cef077fe2477ea56d0907312ccc8f859b629"
         }
       ]
     },
