@@ -40,59 +40,20 @@
           "url": "https://github.com/AleXandrePampuri/pacara-releases/releases/download/v0.4.3/Pacara-Studio-0.4.3-Mac-Apple-Silicon.dmg",
           "bytes": 266777767,
           "sha256": "ee7f543bec6710deb0f21b73c28d88d07016c64024fda47706a4cbedc8ae325a"
-        }
-      ],
-      "summary": [
-        "Cota do Grok gratuito.",
-        "Procurar atualizações sem erro falso."
-      ]
-    },
-    {
-      "version": "0.4.2",
-      "tag": "v0.4.2",
-      "date": "2026-12-22",
-      "notes": "https://github.com/AleXandrePampuri/pacara-releases/releases/tag/v0.4.2",
-      "auto_update": {
-        "windows": true,
-        "macos": false
-      },
-      "files": [
-        {
-          "os": "windows",
-          "arch": "x64",
-          "for": "Windows 10 ou 11 (64 bits)",
-          "name": "Pacara-Studio-0.4.2-Windows-x64.exe",
-          "url": "https://github.com/AleXandrePampuri/pacara-releases/releases/download/v0.4.2/Pacara-Studio-0.4.2-Windows-x64.exe",
-          "bytes": 248990884,
-          "sha256": "6db8101b15ff7e57ee91cf240feb673df9741e140dd9e8fc9e4b82b23cdd41dd"
-        },
-        {
-          "os": "linux",
-          "arch": "x64",
-          "for": "Ubuntu 64 bits (x64)",
-          "name": "Pacara-Studio-0.4.2-Ubuntu-x64.deb",
-          "url": "https://github.com/AleXandrePampuri/pacara-releases/releases/download/v0.4.2/Pacara-Studio-0.4.2-Ubuntu-x64.deb",
-          "bytes": 245563048,
-          "sha256": "47ed045d6626f9838cd039443ce31d582e4839c39f8817712ceca10b6b724441"
-        },
-        {
-          "os": "macos",
-          "arch": "arm64",
-          "for": "Mac com chip Apple (M1 ou mais novo)",
-          "name": "Pacara-Studio-0.4.2-Mac-Apple-Silicon.dmg",
-          "url": "https://github.com/AleXandrePampuri/pacara-releases/releases/download/v0.4.2/Pacara-Studio-0.4.2-Mac-Apple-Silicon.dmg",
-          "bytes": 266762697,
-          "sha256": "606f5019295ff22c45a558a3c24dd58196eb838a72f5aaf55f190281069890a1"
         },
         {
           "os": "macos",
           "arch": "x64",
           "for": "Mac com processador Intel",
-          "name": "Pacara-Studio-0.4.2-Mac-Intel.dmg",
-          "url": "https://github.com/AleXandrePampuri/pacara-releases/releases/download/v0.4.2/Pacara-Studio-0.4.2-Mac-Intel.dmg",
-          "bytes": 275507767,
-          "sha256": "a010c27f0bdb767bcf34c07b4b00cef077fe2477ea56d0907312ccc8f859b629"
+          "name": "Pacara-Studio-0.4.3-Mac-Intel.dmg",
+          "url": "https://github.com/AleXandrePampuri/pacara-releases/releases/download/v0.4.3/Pacara-Studio-0.4.3-Mac-Intel.dmg",
+          "bytes": 275537824,
+          "sha256": "5c16fe859d3e683130da74f32ff1666356aa0fe14dbf09d71da098b4f0e68d8c"
         }
+      ],
+      "summary": [
+        "Cota do Grok gratuito.",
+        "Procurar atualizações sem erro falso."
       ]
     },
     {
