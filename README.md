@@ -6,13 +6,13 @@ Este repositório guarda só os instaladores, as notas de cada versão e este gu
 
 ## Baixar
 
-### Windows: versão 0.4.1
+### Windows: versão 0.4.2
 
 | Seu computador | Arquivo | Tamanho |
 | --- | --- | --- |
-| **Windows 10 ou 11** (64 bits) | [⬇ Pacara-Studio-0.4.1-Windows-x64.exe](https://github.com/AleXandrePampuri/pacara-releases/releases/download/v0.4.1/Pacara-Studio-0.4.1-Windows-x64.exe) | 238 MB |
+| **Windows 10 ou 11** (64 bits) | [⬇ Pacara-Studio-0.4.2-Windows-x64.exe](https://github.com/AleXandrePampuri/pacara-releases/releases/download/v0.4.2/Pacara-Studio-0.4.2-Windows-x64.exe) | 237 MB |
 
-Quem já tem o app no Windows recebe a 0.4.1 sozinho.
+Quem já tem o app no Windows recebe a 0.4.2 sozinho.
 
 ### Ubuntu: versão 0.4.1
 
@@ -59,7 +59,7 @@ No Mac, o app aparece como **Pacara Studio (Beta)** (sem acento no nome do arqui
 **Opcional: conferir se o arquivo veio inteiro.** Rode o comando do seu sistema e compare o resultado com o SHA-256 que está nas notas da versão ou no [`versions.json`](versions.json). Maiúsculas e minúsculas não importam.
 
 ```powershell
-Get-FileHash "$env:USERPROFILE\Downloads\Pacara-Studio-0.4.1-Windows-x64.exe"
+Get-FileHash "$env:USERPROFILE\Downloads\Pacara-Studio-0.4.2-Windows-x64.exe"
 ```
 
 ```bash
@@ -120,7 +120,7 @@ O app abre numa página que verifica quais assistentes de IA estão prontos no s
 - **Codex (ChatGPT):** clique em **Set up** e escolha entrar com a sua conta do ChatGPT. O navegador abre a página da OpenAI. Faça o login e volte para o app.
 - **Claude:** se ainda não estiver instalado, clique em **Install**: o instalador oficial da Anthropic roda sozinho numa janela de terminal. Depois clique em **Set up** e em **Continue with Claude**. O Pacará pergunta qual perfil do Chrome usar e abre a página do Claude nesse perfil, com as contas que você já tem lá. Entre, se a página pedir, e aprove o acesso. Volte ao Pacará: ele conecta sozinho. Só se a página mostrar um código, clique em **Did the page show a code?**, cole e clique em **Continue**.
 - Basta **um** assistente pronto. Clique em **Start**. Se quiser explorar antes, use **Start without an agent**.
-- **Projetos antigos:** se você já usa Codex ou Claude no computador, a página oferece importar projetos e conversas recentes. Marque o que quiser trazer ou deixe tudo desmarcado.
+- **Projetos antigos:** se você já usa Codex, Claude ou Grok no computador, a página oferece importar projetos e conversas recentes. Marque o que quiser trazer ou deixe tudo desmarcado.
 
 Para voltar a essa página depois, vá em **Settings → About → Welcome page → Open**.
 
