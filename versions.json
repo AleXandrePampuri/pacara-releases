@@ -2,8 +2,33 @@
   "app": "Pacará Studio",
   "channel": "stable",
   "guide": "https://github.com/AleXandrePampuri/pacara-releases#readme",
-  "current": "0.4.2",
+  "current": "0.4.3",
   "releases": [
+    {
+      "version": "0.4.3",
+      "tag": "v0.4.3",
+      "date": "2026-12-22",
+      "notes": "https://github.com/AleXandrePampuri/pacara-releases/releases/tag/v0.4.3",
+      "auto_update": {
+        "windows": true,
+        "macos": false
+      },
+      "files": [
+        {
+          "os": "windows",
+          "arch": "x64",
+          "for": "Windows 10 ou 11 (64 bits)",
+          "name": "Pacara-Studio-0.4.3-Windows-x64.exe",
+          "url": "https://github.com/AleXandrePampuri/pacara-releases/releases/download/v0.4.3/Pacara-Studio-0.4.3-Windows-x64.exe",
+          "bytes": 249007158,
+          "sha256": "9d912087c01af53735c165d5218455c6b9c2013ec7cd7afbe82e14d8c79e8f36"
+        }
+      ],
+      "summary": [
+        "Cota do Grok gratuito.",
+        "Procurar atualizações sem erro falso."
+      ]
+    },
     {
       "version": "0.4.2",
       "tag": "v0.4.2",
