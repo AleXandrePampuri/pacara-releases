@@ -2,8 +2,36 @@
   "app": "Pacará Studio",
   "channel": "stable",
   "guide": "https://github.com/AleXandrePampuri/pacara-releases#readme",
-  "current": "0.4.3",
+  "current": "0.5.0",
   "releases": [
+    {
+      "version": "0.5.0",
+      "tag": "v0.5.0",
+      "date": "2026-12-24",
+      "notes": "https://github.com/AleXandrePampuri/pacara-releases/releases/tag/v0.5.0",
+      "auto_update": {
+        "windows": true,
+        "macos": false
+      },
+      "files": [
+        {
+          "os": "windows",
+          "arch": "x64",
+          "for": "Windows 10 ou 11 (64 bits)",
+          "name": "Pacara-Studio-0.5.0-Windows-x64.exe",
+          "url": "https://github.com/AleXandrePampuri/pacara-releases/releases/download/v0.5.0/Pacara-Studio-0.5.0-Windows-x64.exe",
+          "bytes": 250384592,
+          "sha256": "e0a7fe1ff775856737f98f88775930277c33b66c6d834e008046d5a82ed823dc"
+        }
+      ],
+      "summary": [
+        "Respostas lidas em voz alta.",
+        "Connectors das suas contas.",
+        "Adicionar connector.",
+        "Chrome por conta.",
+        "Atualização mais fácil de achar."
+      ]
+    },
     {
       "version": "0.4.3",
       "tag": "v0.4.3",
