@@ -22,6 +22,15 @@
           "url": "https://github.com/AleXandrePampuri/pacara-releases/releases/download/v0.5.1/Pacara-Studio-0.5.1-Windows-x64.exe",
           "bytes": 250381772,
           "sha256": "16500bdea9538e75e364246db1e41710f0369bbd4fa2cd569c98f878ac8d92ba"
+        },
+        {
+          "os": "linux",
+          "arch": "x64",
+          "for": "Ubuntu 64 bits (x64)",
+          "name": "Pacara-Studio-0.5.1-Ubuntu-x64.deb",
+          "url": "https://github.com/AleXandrePampuri/pacara-releases/releases/download/v0.5.1/Pacara-Studio-0.5.1-Ubuntu-x64.deb",
+          "bytes": 246241800,
+          "sha256": "69b0b978e74422db501ade61e2b5bb0ff5b0cadaa0fd12c243a8f6f40fd126c4"
         }
       ],
       "summary": [
