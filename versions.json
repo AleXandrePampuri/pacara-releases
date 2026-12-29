@@ -2,8 +2,42 @@
   "app": "Pacará Studio",
   "channel": "stable",
   "guide": "https://github.com/AleXandrePampuri/pacara-releases#readme",
-  "current": "0.5.2",
+  "current": "0.6.0",
   "releases": [
+    {
+      "version": "0.6.0",
+      "tag": "v0.6.0",
+      "date": "2026-12-29",
+      "notes": "https://github.com/AleXandrePampuri/pacara-releases/releases/tag/v0.6.0",
+      "auto_update": {
+        "windows": true,
+        "macos": false
+      },
+      "files": [
+        {
+          "os": "windows",
+          "arch": "x64",
+          "for": "Windows 10 ou 11 (64 bits)",
+          "name": "Pacara-Studio-0.6.0-Windows-x64.exe",
+          "url": "https://github.com/AleXandrePampuri/pacara-releases/releases/download/v0.6.0/Pacara-Studio-0.6.0-Windows-x64.exe",
+          "bytes": 240860069,
+          "sha256": "9c426554c8f2d83ebcfeff7c7f437ce071c58a82ffab5a06b42e72d808df10e8"
+        }
+      ],
+      "summary": [
+        "Base do app renovada.",
+        "Ditado mais limpo, só no Windows por enquanto.",
+        "Dora e Alex fáceis de achar.",
+        "GitHub Copilot.",
+        "Perfis separados também para os agentes.",
+        "Copiar uma conversa com /fork.",
+        "Conversa em janela própria.",
+        "Troca rápida com Ctrl+Tab.",
+        "Avisos mais calmos.",
+        "Várias máquinas.",
+        "Barra lateral mais clara."
+      ]
+    },
     {
       "version": "0.5.2",
       "tag": "v0.5.2",
