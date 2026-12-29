@@ -31,6 +31,15 @@
           "url": "https://github.com/AleXandrePampuri/pacara-releases/releases/download/v0.5.2/Pacara-Studio-0.5.2-Ubuntu-x64.deb",
           "bytes": 246220632,
           "sha256": "2287ab776b183b1a56328bc87d8d72c29e2ef3577f4df90272bac3011db17f00"
+        },
+        {
+          "os": "macos",
+          "arch": "arm64",
+          "for": "Mac com chip Apple (M1 ou mais novo)",
+          "name": "Pacara-Studio-0.5.2-Mac-Apple-Silicon.dmg",
+          "url": "https://github.com/AleXandrePampuri/pacara-releases/releases/download/v0.5.2/Pacara-Studio-0.5.2-Mac-Apple-Silicon.dmg",
+          "bytes": 268424738,
+          "sha256": "935641445863c417bac3841e3c64ecf4f53860ccc287ff8c8c6f9288fb367eb7"
         }
       ],
       "summary": [
