@@ -40,6 +40,15 @@
           "url": "https://github.com/AleXandrePampuri/pacara-releases/releases/download/v0.5.2/Pacara-Studio-0.5.2-Mac-Apple-Silicon.dmg",
           "bytes": 268424738,
           "sha256": "935641445863c417bac3841e3c64ecf4f53860ccc287ff8c8c6f9288fb367eb7"
+        },
+        {
+          "os": "macos",
+          "arch": "x64",
+          "for": "Mac com processador Intel",
+          "name": "Pacara-Studio-0.5.2-Mac-Intel.dmg",
+          "url": "https://github.com/AleXandrePampuri/pacara-releases/releases/download/v0.5.2/Pacara-Studio-0.5.2-Mac-Intel.dmg",
+          "bytes": 277229046,
+          "sha256": "02cd2b2cef07935490e4359e647701d02bf654e8d5252cba5bcab41fb1a83208"
         }
       ],
       "summary": [
@@ -51,64 +60,6 @@
         "Cartões de thread mais completos.",
         "Logo abre e fecha a barra lateral.",
         "Links de arquivos com espaço no caminho.",
-        "Bolinha em todo projeto.",
-        "Primeiro chat já como Orchestrator.",
-        "Perfil na hora de criar.",
-        "Respostas lidas em voz alta.",
-        "Connectors das suas contas.",
-        "Adicionar connector.",
-        "Chrome por conta.",
-        "Atualização mais fácil de achar."
-      ]
-    },
-    {
-      "version": "0.5.1",
-      "tag": "v0.5.1",
-      "date": "2026-12-28",
-      "notes": "https://github.com/AleXandrePampuri/pacara-releases/releases/tag/v0.5.1",
-      "auto_update": {
-        "windows": true,
-        "macos": false
-      },
-      "files": [
-        {
-          "os": "windows",
-          "arch": "x64",
-          "for": "Windows 10 ou 11 (64 bits)",
-          "name": "Pacara-Studio-0.5.1-Windows-x64.exe",
-          "url": "https://github.com/AleXandrePampuri/pacara-releases/releases/download/v0.5.1/Pacara-Studio-0.5.1-Windows-x64.exe",
-          "bytes": 250381772,
-          "sha256": "16500bdea9538e75e364246db1e41710f0369bbd4fa2cd569c98f878ac8d92ba"
-        },
-        {
-          "os": "linux",
-          "arch": "x64",
-          "for": "Ubuntu 64 bits (x64)",
-          "name": "Pacara-Studio-0.5.1-Ubuntu-x64.deb",
-          "url": "https://github.com/AleXandrePampuri/pacara-releases/releases/download/v0.5.1/Pacara-Studio-0.5.1-Ubuntu-x64.deb",
-          "bytes": 246241800,
-          "sha256": "69b0b978e74422db501ade61e2b5bb0ff5b0cadaa0fd12c243a8f6f40fd126c4"
-        },
-        {
-          "os": "macos",
-          "arch": "arm64",
-          "for": "Mac com chip Apple (M1 ou mais novo)",
-          "name": "Pacara-Studio-0.5.1-Mac-Apple-Silicon.dmg",
-          "url": "https://github.com/AleXandrePampuri/pacara-releases/releases/download/v0.5.1/Pacara-Studio-0.5.1-Mac-Apple-Silicon.dmg",
-          "bytes": 268410210,
-          "sha256": "d4bac1287725da3af7e533ba89773a07f789dabddfe9b657925780791059830c"
-        },
-        {
-          "os": "macos",
-          "arch": "x64",
-          "for": "Mac com processador Intel",
-          "name": "Pacara-Studio-0.5.1-Mac-Intel.dmg",
-          "url": "https://github.com/AleXandrePampuri/pacara-releases/releases/download/v0.5.1/Pacara-Studio-0.5.1-Mac-Intel.dmg",
-          "bytes": 277269441,
-          "sha256": "95b6beb4d77b1deece3dfbfce251b71e74e26133f2862af2af6d4ce6ed1382b4"
-        }
-      ],
-      "summary": [
         "Bolinha em todo projeto.",
         "Primeiro chat já como Orchestrator.",
         "Perfil na hora de criar.",
