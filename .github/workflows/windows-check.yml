@@ -1,0 +1,99 @@
+# Installs and updates Pacará Studio on a throwaway Windows runner, so nobody's
+# own computer is used for it. It never uploads anything to a release.
+#   installer: installs the previous version, then the new installer over it.
+#   updater:   the previous version finds, downloads and installs the new one.
+name: Windows check
+
+on:
+  workflow_dispatch:
+    inputs:
+      version:
+        description: "Versão nova, ex.: 0.5.2"
+        type: string
+        required: true
+      previous:
+        description: "Versão instalada antes, ex.: 0.5.1"
+        type: string
+        required: true
+      mode:
+        description: "installer (vale com a release em rascunho) ou updater (release já publicada)"
+        type: choice
+        options: [installer, updater]
+        default: installer
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    name: ${{ inputs.mode }} ${{ inputs.previous }} → ${{ inputs.version }}
+    runs-on: windows-2025
+    timeout-minutes: 45
+    permissions:
+      contents: write # drafts are visible only to tokens that can write
+    env:
+      V: ${{ inputs.version }}
+      OLD: ${{ inputs.previous }}
+      MODE: ${{ inputs.mode }}
+    defaults:
+      run:
+        shell: pwsh
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
+        with:
+          persist-credentials: false
+
+      - name: Download
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          $ErrorActionPreference = 'Stop'
+          gh release download "v$env:OLD" --repo $env:GITHUB_REPOSITORY --pattern '*Windows-x64.exe' --dir old
+          if ($LASTEXITCODE) { exit 1 }
+          if ($env:MODE -eq 'installer') {
+            gh release download "v$env:V" --repo $env:GITHUB_REPOSITORY --pattern '*Windows-x64.exe' --dir new
+            if ($LASTEXITCODE) { exit 1 }
+          }
+          Get-ChildItem old, new -ErrorAction SilentlyContinue | Get-FileHash | Format-List
+
+      - name: Install the previous version and leave data behind
+        run: |
+          $ErrorActionPreference = 'Stop'
+          Start-Process -Wait (Get-ChildItem old/*.exe).FullName '/S'
+          $data = "$HOME/.pacara/userdata"; New-Item -ItemType Directory -Force $data | Out-Null
+          Set-Content "$data/anonymous-id" 'synthetic-test-id'
+          Set-Content "$data/keep-me.txt" 'keep'
+          New-Item -ItemType Directory -Force "$HOME/.t3/userdata" | Out-Null
+          Set-Content "$HOME/.t3/userdata/anonymous-id" 'other-app'
+          Get-ChildItem "$env:LOCALAPPDATA/pacara-studio-updater" -ErrorAction SilentlyContinue
+
+      - name: Install the new version over it, without opening it
+        if: inputs.mode == 'installer'
+        run: |
+          $ErrorActionPreference = 'Stop'
+          Start-Process -Wait (Get-ChildItem new/*.exe).FullName '/S'
+          $data = "$HOME/.pacara/userdata"
+          if (Test-Path "$data/anonymous-id") { throw 'the installer kept the old analytics ID' }
+          if (!(Test-Path "$data/keep-me.txt")) { throw 'the installer removed user data' }
+          if (!(Test-Path "$HOME/.t3/userdata/anonymous-id")) { throw "the installer touched another app's data" }
+
+      - name: Open the new version
+        if: inputs.mode == 'installer'
+        timeout-minutes: 8
+        run: node .github/scripts/windows-check.mjs open $env:V
+
+      - name: Update from inside the app
+        if: inputs.mode == 'updater'
+        timeout-minutes: 25
+        run: node .github/scripts/windows-check.mjs update $env:OLD $env:V
+
+      - name: Check the data
+        run: |
+          $data = "$HOME/.pacara/userdata"
+          Get-ChildItem $data | Select-Object Name, Length
+          if (Test-Path "$data/anonymous-id") { throw 'the old analytics ID is back' }
+          if (!(Test-Path "$data/keep-me.txt")) { throw 'user data is gone' }
+
+      - name: App logs on failure
+        if: failure()
+        run: Get-ChildItem "$HOME/.pacara/userdata/logs" -Recurse -File -ErrorAction SilentlyContinue | ForEach-Object { "== $($_.FullName)"; Get-Content $_ -Tail 40 }
