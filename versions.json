@@ -2,8 +2,41 @@
   "app": "Pacará Studio",
   "channel": "stable",
   "guide": "https://github.com/AleXandrePampuri/pacara-releases#readme",
-  "current": "0.6.0",
+  "current": "0.7.0",
   "releases": [
+    {
+      "version": "0.7.0",
+      "tag": "v0.7.0",
+      "date": "2026-12-30",
+      "notes": "https://github.com/AleXandrePampuri/pacara-releases/releases/tag/v0.7.0",
+      "auto_update": {
+        "windows": true,
+        "macos": false
+      },
+      "files": [
+        {
+          "os": "windows",
+          "arch": "x64",
+          "for": "Windows 10 ou 11 (64 bits)",
+          "name": "Pacara-Studio-0.7.0-Windows-x64.exe",
+          "url": "https://github.com/AleXandrePampuri/pacara-releases/releases/download/v0.7.0/Pacara-Studio-0.7.0-Windows-x64.exe",
+          "bytes": 240861565,
+          "sha256": "4110e8c10307247a330ff32d4659f3f2397aaba7b6826003e87f4c16e1dc9692"
+        }
+      ],
+      "summary": [
+        "Dora e Alex voltaram a falar.",
+        "Menu esquerdo retraído.",
+        "A cor do perfil no app.",
+        "Conversas que voltam sozinhas quando a cota renova.",
+        "Quem delega só sai do menu na mão.",
+        "Connectors em cartões.",
+        "Orchestrator com espaço próprio.",
+        "Busca que entende frases do dia a dia.",
+        "Pastas com nome legível.",
+        "Roda de cotas sem repetição."
+      ]
+    },
     {
       "version": "0.6.0",
       "tag": "v0.6.0",
