@@ -40,6 +40,15 @@
           "url": "https://github.com/AleXandrePampuri/pacara-releases/releases/download/v0.7.2/Pacara-Studio-0.7.2-Mac-Apple-Silicon.dmg",
           "bytes": 248120771,
           "sha256": "b6ccfcf3c4be0b02e7b4324321f9cb066e04d7b861d5ef46087cc0218d0c565a"
+        },
+        {
+          "os": "macos",
+          "arch": "x64",
+          "for": "Mac com processador Intel",
+          "name": "Pacara-Studio-0.7.2-Mac-Intel.dmg",
+          "url": "https://github.com/AleXandrePampuri/pacara-releases/releases/download/v0.7.2/Pacara-Studio-0.7.2-Mac-Intel.dmg",
+          "bytes": 244443983,
+          "sha256": "4702f6d232f161d1fed4113b77afe1e2d6fce95768990505e6fc0c7d148f1841"
         }
       ],
       "summary": [
@@ -48,60 +57,6 @@
         "Cor certa na linha do projeto.",
         "A cor do perfil também ao passar o mouse.",
         "Borda do botão das delegadas."
-      ]
-    },
-    {
-      "version": "0.7.1",
-      "tag": "v0.7.1",
-      "date": "2026-12-31",
-      "notes": "https://github.com/AleXandrePampuri/pacara-releases/releases/tag/v0.7.1",
-      "auto_update": {
-        "windows": true,
-        "macos": false
-      },
-      "files": [
-        {
-          "os": "windows",
-          "arch": "x64",
-          "for": "Windows 10 ou 11 (64 bits)",
-          "name": "Pacara-Studio-0.7.1-Windows-x64.exe",
-          "url": "https://github.com/AleXandrePampuri/pacara-releases/releases/download/v0.7.1/Pacara-Studio-0.7.1-Windows-x64.exe",
-          "bytes": 240881382,
-          "sha256": "8610fc80b667cbe41a9efe9921c91adeef25297d6253c9d38805a12b95fce647"
-        },
-        {
-          "os": "linux",
-          "arch": "x64",
-          "for": "Ubuntu 64 bits (x64)",
-          "name": "Pacara-Studio-0.7.1-Ubuntu-x64.deb",
-          "url": "https://github.com/AleXandrePampuri/pacara-releases/releases/download/v0.7.1/Pacara-Studio-0.7.1-Ubuntu-x64.deb",
-          "bytes": 225184648,
-          "sha256": "d406104f36900e3ab7d47093f8520ad0f6977041cd1d9eb13103f978f533a9e2"
-        },
-        {
-          "os": "macos",
-          "arch": "arm64",
-          "for": "Mac com chip Apple (M1 ou mais novo)",
-          "name": "Pacara-Studio-0.7.1-Mac-Apple-Silicon.dmg",
-          "url": "https://github.com/AleXandrePampuri/pacara-releases/releases/download/v0.7.1/Pacara-Studio-0.7.1-Mac-Apple-Silicon.dmg",
-          "bytes": 248117041,
-          "sha256": "d3392e8fb6450760dc29fe3a11db1c7ad1833ba1808b67cf8767172f8a28f0a8"
-        },
-        {
-          "os": "macos",
-          "arch": "x64",
-          "for": "Mac com processador Intel",
-          "name": "Pacara-Studio-0.7.1-Mac-Intel.dmg",
-          "url": "https://github.com/AleXandrePampuri/pacara-releases/releases/download/v0.7.1/Pacara-Studio-0.7.1-Mac-Intel.dmg",
-          "bytes": 244443125,
-          "sha256": "9270955f7040d67dc77f78843359cfc2372d0990cf6f50a32e239d20ef1cf8b2"
-        }
-      ],
-      "summary": [
-        "Threads delegadas mais fáceis de achar no menu retraído.",
-        "O estado da conversa aparece na borda desse botão.",
-        "Menu retraído mais limpo.",
-        "Mensagem enviada no meio do trabalho: entregue ou lida."
       ]
     },
     {
