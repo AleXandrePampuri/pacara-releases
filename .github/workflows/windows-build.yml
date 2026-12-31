@@ -1,0 +1,140 @@
+# Builds the unsigned Windows installer of Pacará Studio on free public-repo
+# runners. The app code is private: it is checked out with a read-only deploy key
+# (secret PACARA_STUDIO_DEPLOY_KEY) and the key is removed before any build
+# script runs. "Windows check" tests the installer after it is on the release.
+# Manual only, so forks and pull requests never see the secret.
+name: Windows build
+
+on:
+  workflow_dispatch:
+    inputs:
+      version:
+        description: "Versão do app, ex.: 0.7.2"
+        type: string
+        required: true
+      ref:
+        description: "Commit do código (pacara-studio), hash completo"
+        type: string
+        default: main
+      release_tag:
+        description: "Release onde anexar o instalador (vazio = não anexar)"
+        type: string
+        default: ""
+
+permissions:
+  contents: read
+
+concurrency:
+  group: windows-build-${{ inputs.version }}
+  cancel-in-progress: false
+
+jobs:
+  build:
+    name: Build installer
+    runs-on: windows-2025
+    timeout-minutes: 90
+    defaults:
+      run:
+        working-directory: src
+    steps:
+      - name: Allow long paths
+        shell: bash
+        working-directory: .
+        run: git config --global core.longpaths true
+
+      - name: Checkout app code (read-only key)
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
+        with:
+          repository: AleXandrePampuri/pacara-studio
+          ref: ${{ inputs.ref }}
+          ssh-key: ${{ secrets.PACARA_STUDIO_DEPLOY_KEY }}
+          path: src
+          sparse-checkout: |
+            /*
+            !/.repos/
+          sparse-checkout-cone-mode: false
+
+      - name: Remove the key from the runner
+        shell: bash
+        run: |
+          set -euo pipefail
+          RUNNER_TEMP=$(cygpath -u "$RUNNER_TEMP")
+          git config --local --unset-all core.sshCommand || true
+          git config --local --get-regexp '^includeif\..*\.path$' | while read -r key file; do
+            rm -f "$file"; git config --local --unset-all "$key"
+          done || true
+          git config --local --name-only --get-regexp '^http\..*\.extraheader$' | while read -r key; do
+            git config --local --unset-all "$key"
+          done || true
+          find "$RUNNER_TEMP" -maxdepth 2 -type f \( -name 'git-credentials-*' -o -name '*known_hosts*' \) -delete
+          find "$RUNNER_TEMP" -maxdepth 2 -type f -size -8k -exec grep -l 'PRIVATE KEY' {} + 2>/dev/null | xargs -r rm -f || true
+          if grep -rlqs 'PRIVATE KEY' "$RUNNER_TEMP" ~/.ssh; then
+            echo "::error::a private key is still on the runner"; exit 1
+          fi
+          if git config --local --get-regexp 'sshcommand|extraheader|includeif'; then
+            echo "::error::checkout credentials are still configured"; exit 1
+          fi
+          echo "Code at $(git rev-parse --short HEAD); key removed."
+
+      - name: Setup Vite+
+        uses: voidzero-dev/setup-vp@250f29ce396baf5e8f24498e17c0dfdebabc26eb # v1.15.0
+        with:
+          node-version-file: src/package.json
+          cache: false
+          run-install: false
+
+      - name: Install
+        run: vp install
+
+      - name: Rust target
+        run: rustup target add x86_64-pc-windows-msvc
+
+      - name: Build installer
+        shell: pwsh
+        env:
+          T3CODE_DESKTOP_SIGNED: "false"
+          # Running the packaged exe on Windows leaves it locked, and the build fails with EBUSY.
+          T3CODE_DESKTOP_UNTRUSTED_BUNDLE: "true"
+          T3CODE_DESKTOP_UPDATE_REPOSITORY: AleXandrePampuri/pacara-releases
+          V: ${{ inputs.version }}
+        run: vp run dist:desktop:artifact --platform win --target nsis --arch x64 --build-version "$env:V" --output-dir release
+
+      - name: Hashes
+        shell: bash
+        run: ls -l release && cat release/latest.yml && sha256sum release/*.exe
+
+      - name: Upload installer
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: windows-installer-${{ inputs.version }}
+          path: |
+            src/release/*.exe
+            src/release/*.exe.blockmap
+            src/release/latest.yml
+          if-no-files-found: error
+          retention-days: 7
+
+  attach:
+    name: Attach to the release
+    needs: build
+    if: inputs.release_tag != ''
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: write
+    steps:
+      - name: Download installer
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: windows-installer-${{ inputs.version }}
+          path: installer
+
+      - name: Attach
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ inputs.release_tag }}
+          V: ${{ inputs.version }}
+        run: |
+          set -euo pipefail
+          cd installer
+          test -f "Pacara-Studio-$V-Windows-x64.exe"
+          gh release upload "$TAG" ./* --repo "$GITHUB_REPOSITORY" --clobber
