@@ -2,8 +2,35 @@
   "app": "Pacará Studio",
   "channel": "stable",
   "guide": "https://github.com/AleXandrePampuri/pacara-releases#readme",
-  "current": "0.7.0",
+  "current": "0.7.1",
   "releases": [
+    {
+      "version": "0.7.1",
+      "tag": "v0.7.1",
+      "date": "2026-12-31",
+      "notes": "https://github.com/AleXandrePampuri/pacara-releases/releases/tag/v0.7.1",
+      "auto_update": {
+        "windows": true,
+        "macos": false
+      },
+      "files": [
+        {
+          "os": "windows",
+          "arch": "x64",
+          "for": "Windows 10 ou 11 (64 bits)",
+          "name": "Pacara-Studio-0.7.1-Windows-x64.exe",
+          "url": "https://github.com/AleXandrePampuri/pacara-releases/releases/download/v0.7.1/Pacara-Studio-0.7.1-Windows-x64.exe",
+          "bytes": 240881382,
+          "sha256": "8610fc80b667cbe41a9efe9921c91adeef25297d6253c9d38805a12b95fce647"
+        }
+      ],
+      "summary": [
+        "Threads delegadas mais fáceis de achar no menu retraído.",
+        "O estado da conversa aparece na borda desse botão.",
+        "Menu retraído mais limpo.",
+        "Mensagem enviada no meio do trabalho: entregue ou lida."
+      ]
+    },
     {
       "version": "0.7.0",
       "tag": "v0.7.0",
