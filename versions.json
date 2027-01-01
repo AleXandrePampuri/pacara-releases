@@ -31,6 +31,15 @@
           "url": "https://github.com/AleXandrePampuri/pacara-releases/releases/download/v0.7.3/Pacara-Studio-0.7.3-Ubuntu-x64.deb",
           "bytes": 225223656,
           "sha256": "12dee0d81e8061a28c899bd83ce7f6dbe4e581787add59c7b4f3afb9bcc9474d"
+        },
+        {
+          "os": "macos",
+          "arch": "arm64",
+          "for": "Mac com chip Apple (M1 ou mais novo)",
+          "name": "Pacara-Studio-0.7.3-Mac-Apple-Silicon.dmg",
+          "url": "https://github.com/AleXandrePampuri/pacara-releases/releases/download/v0.7.3/Pacara-Studio-0.7.3-Mac-Apple-Silicon.dmg",
+          "bytes": 248166128,
+          "sha256": "0cb2c97b37b4f105cf57aa41c542c1e1c8e1b952212cea276728af8f4a0f369e"
         }
       ],
       "summary": [
