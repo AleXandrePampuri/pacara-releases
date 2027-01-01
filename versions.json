@@ -2,8 +2,37 @@
   "app": "Pacará Studio",
   "channel": "stable",
   "guide": "https://github.com/AleXandrePampuri/pacara-releases#readme",
-  "current": "0.7.2",
+  "current": "0.7.3",
   "releases": [
+    {
+      "version": "0.7.3",
+      "tag": "v0.7.3",
+      "date": "2027-01-01",
+      "notes": "https://github.com/AleXandrePampuri/pacara-releases/releases/tag/v0.7.3",
+      "auto_update": {
+        "windows": true,
+        "macos": false
+      },
+      "files": [
+        {
+          "os": "windows",
+          "arch": "x64",
+          "for": "Windows 10 ou 11 (64 bits)",
+          "name": "Pacara-Studio-0.7.3-Windows-x64.exe",
+          "url": "https://github.com/AleXandrePampuri/pacara-releases/releases/download/v0.7.3/Pacara-Studio-0.7.3-Windows-x64.exe",
+          "bytes": 240933438,
+          "sha256": "008fe6a43cf95242e015ae7e5cf64d30972031f1727d61a2f72783446c4227b5"
+        }
+      ],
+      "summary": [
+        "Artefatos com versões.",
+        "Marcar em páginas e imagens.",
+        "Modelos prontos para as páginas.",
+        "Páginas, gráficos e imagens em todas as contas.",
+        "Modelos de voz só quando você pede.",
+        "Menu aberto mais limpo."
+      ]
+    },
     {
       "version": "0.7.2",
       "tag": "v0.7.2",
