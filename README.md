@@ -27,7 +27,7 @@ Para instalar, veja a [seção 3C](#3c-instalar-no-ubuntu).
 | Seu computador | Arquivo | Tamanho |
 | --- | --- | --- |
 | **Mac com chip Apple** (M1, M2, M3, M4…) | [⬇ Pacara-Studio-0.7.3-Mac-Apple-Silicon.dmg](https://github.com/AleXandrePampuri/pacara-releases/releases/download/v0.7.3/Pacara-Studio-0.7.3-Mac-Apple-Silicon.dmg) | 237 MB |
-| **Mac com processador Intel** | [⬇ Pacara-Studio-0.7.2-Mac-Intel.dmg](https://github.com/AleXandrePampuri/pacara-releases/releases/download/v0.7.2/Pacara-Studio-0.7.2-Mac-Intel.dmg) | 233 MB |
+| **Mac com processador Intel** | [⬇ Pacara-Studio-0.7.3-Mac-Intel.dmg](https://github.com/AleXandrePampuri/pacara-releases/releases/download/v0.7.3/Pacara-Studio-0.7.3-Mac-Intel.dmg) | 233 MB |
 
 No Mac, o app aparece como **Pacara Studio (Beta)** (sem acento no nome do arquivo) e a atualização é manual (veja a [seção 5](#5-atualizar-para-uma-versão-nova)).
 

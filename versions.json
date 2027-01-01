@@ -40,6 +40,15 @@
           "url": "https://github.com/AleXandrePampuri/pacara-releases/releases/download/v0.7.3/Pacara-Studio-0.7.3-Mac-Apple-Silicon.dmg",
           "bytes": 248166128,
           "sha256": "0cb2c97b37b4f105cf57aa41c542c1e1c8e1b952212cea276728af8f4a0f369e"
+        },
+        {
+          "os": "macos",
+          "arch": "x64",
+          "for": "Mac com processador Intel",
+          "name": "Pacara-Studio-0.7.3-Mac-Intel.dmg",
+          "url": "https://github.com/AleXandrePampuri/pacara-releases/releases/download/v0.7.3/Pacara-Studio-0.7.3-Mac-Intel.dmg",
+          "bytes": 244481067,
+          "sha256": "bb304050b4bdd806d993a61a5aa25dbf9d7b4f39cf8edd0350468b6b431d3be3"
         }
       ],
       "summary": [
@@ -49,61 +58,6 @@
         "Páginas, gráficos e imagens em todas as contas.",
         "Modelos de voz só quando você pede.",
         "Menu aberto mais limpo."
-      ]
-    },
-    {
-      "version": "0.7.2",
-      "tag": "v0.7.2",
-      "date": "2026-12-31",
-      "notes": "https://github.com/AleXandrePampuri/pacara-releases/releases/tag/v0.7.2",
-      "auto_update": {
-        "windows": true,
-        "macos": false
-      },
-      "files": [
-        {
-          "os": "windows",
-          "arch": "x64",
-          "for": "Windows 10 ou 11 (64 bits)",
-          "name": "Pacara-Studio-0.7.2-Windows-x64.exe",
-          "url": "https://github.com/AleXandrePampuri/pacara-releases/releases/download/v0.7.2/Pacara-Studio-0.7.2-Windows-x64.exe",
-          "bytes": 240877919,
-          "sha256": "565403ee2e1792e43c02c9ed82aa0e661088cf2217e8ed7c383aff4b81b32bf2"
-        },
-        {
-          "os": "linux",
-          "arch": "x64",
-          "for": "Ubuntu 64 bits (x64)",
-          "name": "Pacara-Studio-0.7.2-Ubuntu-x64.deb",
-          "url": "https://github.com/AleXandrePampuri/pacara-releases/releases/download/v0.7.2/Pacara-Studio-0.7.2-Ubuntu-x64.deb",
-          "bytes": 225183748,
-          "sha256": "ee7d965dec4adaea66cc6d74f5254e22e568317ebacb0244da88209fb5773797"
-        },
-        {
-          "os": "macos",
-          "arch": "arm64",
-          "for": "Mac com chip Apple (M1 ou mais novo)",
-          "name": "Pacara-Studio-0.7.2-Mac-Apple-Silicon.dmg",
-          "url": "https://github.com/AleXandrePampuri/pacara-releases/releases/download/v0.7.2/Pacara-Studio-0.7.2-Mac-Apple-Silicon.dmg",
-          "bytes": 248120771,
-          "sha256": "b6ccfcf3c4be0b02e7b4324321f9cb066e04d7b861d5ef46087cc0218d0c565a"
-        },
-        {
-          "os": "macos",
-          "arch": "x64",
-          "for": "Mac com processador Intel",
-          "name": "Pacara-Studio-0.7.2-Mac-Intel.dmg",
-          "url": "https://github.com/AleXandrePampuri/pacara-releases/releases/download/v0.7.2/Pacara-Studio-0.7.2-Mac-Intel.dmg",
-          "bytes": 244443983,
-          "sha256": "4702f6d232f161d1fed4113b77afe1e2d6fce95768990505e6fc0c7d148f1841"
-        }
-      ],
-      "summary": [
-        "Lista longa de threads delegadas.",
-        "Settled vale também para as delegadas.",
-        "Cor certa na linha do projeto.",
-        "A cor do perfil também ao passar o mouse.",
-        "Borda do botão das delegadas."
       ]
     },
     {
